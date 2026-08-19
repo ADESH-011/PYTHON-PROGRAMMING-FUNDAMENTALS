@@ -20,3 +20,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-3-tuples-lists-edges`
 - **Note:** Listed boundary inputs to verify for `CH-3-Tuples-Lists`: empty input, duplicates, invalid types, and exception paths.
 
+## CH-6-Functions edge-case checklist
+
+- **Date:** 2026-08-19
+- **Topic:** `ch-6-functions-edges`
+- **Note:** Listed boundary inputs to verify for `CH-6-Functions`: empty input, duplicates, invalid types, and exception paths.
+
