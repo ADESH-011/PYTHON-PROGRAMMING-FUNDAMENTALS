@@ -782,3 +782,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/sets`
 - **Focus:** Applied traceback reading notes review covering set algebra & o(1) lookups.
 
+### Set algebra & O(1) lookups (Pythonic idiom notes)
+
+- **Date:** 2026-08-19
+- **Area:** `core/sets`
+- **Focus:** Applied Pythonic idiom notes review covering set algebra & o(1) lookups.
+
