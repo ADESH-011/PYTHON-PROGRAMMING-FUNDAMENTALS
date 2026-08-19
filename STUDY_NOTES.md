@@ -770,3 +770,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-7-recursion-edges`
 - **Note:** Listed boundary inputs to verify for `CH-7-Recursion`: empty input, duplicates, invalid types, and exception paths.
 
+### Pathlib traversal & safe writes (concise reference)
+
+- **Date:** 2026-08-19
+- **Area:** `io/pathlib`
+- **Focus:** Applied concise reference review covering pathlib traversal & safe writes.
+
