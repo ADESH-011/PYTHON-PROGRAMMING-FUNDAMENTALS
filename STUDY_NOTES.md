@@ -14,3 +14,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `generators`
 - **Note:** Yield items lazily so large file scans stay O(1) memory instead of materializing full intermediate lists.
 
+## CH-3-Tuples-Lists edge-case checklist
+
+- **Date:** 2026-08-19
+- **Topic:** `ch-3-tuples-lists-edges`
+- **Note:** Listed boundary inputs to verify for `CH-3-Tuples-Lists`: empty input, duplicates, invalid types, and exception paths.
+
