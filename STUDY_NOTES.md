@@ -788,3 +788,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/sets`
 - **Focus:** Applied Pythonic idiom notes review covering set algebra & o(1) lookups.
 
+### Specific exception handling & chaining (edge-case matrix)
+
+- **Date:** 2026-08-19
+- **Area:** `io/errors`
+- **Focus:** Applied edge-case matrix review covering specific exception handling & chaining.
+
