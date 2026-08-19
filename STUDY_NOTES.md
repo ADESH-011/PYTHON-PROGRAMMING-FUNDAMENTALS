@@ -26,3 +26,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-6-functions-edges`
 - **Note:** Listed boundary inputs to verify for `CH-6-Functions`: empty input, duplicates, invalid types, and exception paths.
 
+## Short-circuit checks with any and all
+
+- **Date:** 2026-08-19
+- **Topic:** `any-all`
+- **Note:** Pass generator expressions like `any(p(x) for x in xs)` so evaluation stops on the first matching item.
+
