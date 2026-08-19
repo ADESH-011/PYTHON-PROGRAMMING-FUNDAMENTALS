@@ -776,3 +776,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/pathlib`
 - **Focus:** Applied concise reference review covering pathlib traversal & safe writes.
 
+### Set algebra & O(1) lookups (traceback reading notes)
+
+- **Date:** 2026-08-19
+- **Area:** `core/sets`
+- **Focus:** Applied traceback reading notes review covering set algebra & o(1) lookups.
+
