@@ -824,3 +824,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/typing`
 - **Focus:** Applied Pythonic idiom notes review covering static type-hint annotations.
 
+### Lazy itertools & generator pipelines (stdlib helper review)
+
+- **Date:** 2026-08-20
+- **Area:** `stdlib/itertools`
+- **Focus:** Applied stdlib helper review review covering lazy itertools & generator pipelines.
+
