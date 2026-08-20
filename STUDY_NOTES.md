@@ -818,3 +818,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/classes`
 - **Focus:** Applied common bug checklist review covering dataclasses, __repr__ & slots.
 
+### Static type-hint annotations (Pythonic idiom notes)
+
+- **Date:** 2026-08-20
+- **Area:** `qa/typing`
+- **Focus:** Applied Pythonic idiom notes review covering static type-hint annotations.
+
