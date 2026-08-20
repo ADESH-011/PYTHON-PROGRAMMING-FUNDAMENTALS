@@ -806,3 +806,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/sets`
 - **Focus:** Applied concise reference review covering set algebra & o(1) lookups.
 
+### Deque BFS & defaultdict grouping (decomposition notes)
+
+- **Date:** 2026-08-20
+- **Area:** `stdlib/collections`
+- **Focus:** Applied decomposition notes review covering deque bfs & defaultdict grouping.
+
