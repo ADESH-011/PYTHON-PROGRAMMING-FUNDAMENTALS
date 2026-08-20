@@ -812,3 +812,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/collections`
 - **Focus:** Applied decomposition notes review covering deque bfs & defaultdict grouping.
 
+### Dataclasses, __repr__ & slots (common bug checklist)
+
+- **Date:** 2026-08-20
+- **Area:** `oop/classes`
+- **Focus:** Applied common bug checklist review covering dataclasses, __repr__ & slots.
+
