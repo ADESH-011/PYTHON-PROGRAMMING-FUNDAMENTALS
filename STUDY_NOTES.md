@@ -800,3 +800,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/lists`
 - **Focus:** Applied decomposition notes review covering list comprehension & aliasing.
 
+### Set algebra & O(1) lookups (concise reference)
+
+- **Date:** 2026-08-20
+- **Area:** `core/sets`
+- **Focus:** Applied concise reference review covering set algebra & o(1) lookups.
+
