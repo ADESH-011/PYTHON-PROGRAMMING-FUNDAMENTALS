@@ -866,3 +866,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/collections`
 - **Focus:** Applied lazy vs eager memory notes review covering deque bfs & defaultdict grouping.
 
+### Closures, *args & keyword-only APIs (Big-O runtime check)
+
+- **Date:** 2026-08-24
+- **Area:** `core/functions`
+- **Focus:** Applied Big-O runtime check review covering closures, *args & keyword-only apis.
+
