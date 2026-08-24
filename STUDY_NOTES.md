@@ -884,3 +884,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/typing`
 - **Focus:** Applied Big-O runtime check review covering static type-hint annotations.
 
+### Pathlib traversal & safe writes (common bug checklist)
+
+- **Date:** 2026-08-24
+- **Area:** `io/pathlib`
+- **Focus:** Applied common bug checklist review covering pathlib traversal & safe writes.
+
