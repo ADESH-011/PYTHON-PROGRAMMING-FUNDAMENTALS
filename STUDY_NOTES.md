@@ -872,3 +872,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/functions`
 - **Focus:** Applied Big-O runtime check review covering closures, *args & keyword-only apis.
 
+### Parametrized pytest case design (concise reference)
+
+- **Date:** 2026-08-24
+- **Area:** `qa/pytest`
+- **Focus:** Applied concise reference review covering parametrized pytest case design.
+
