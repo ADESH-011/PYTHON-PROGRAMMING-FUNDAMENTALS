@@ -854,3 +854,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/typing`
 - **Focus:** Applied lazy vs eager memory notes review covering static type-hint annotations.
 
+### List comprehension & aliasing (Pythonic idiom notes)
+
+- **Date:** 2026-08-24
+- **Area:** `core/lists`
+- **Focus:** Applied Pythonic idiom notes review covering list comprehension & aliasing.
+
