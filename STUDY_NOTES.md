@@ -848,3 +848,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/lists`
 - **Focus:** Applied stdlib helper review review covering list comprehension & aliasing.
 
+### Static type-hint annotations (lazy vs eager memory notes)
+
+- **Date:** 2026-08-24
+- **Area:** `qa/typing`
+- **Focus:** Applied lazy vs eager memory notes review covering static type-hint annotations.
+
