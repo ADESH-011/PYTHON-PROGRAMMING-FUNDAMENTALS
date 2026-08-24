@@ -878,3 +878,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/pytest`
 - **Focus:** Applied concise reference review covering parametrized pytest case design.
 
+### Static type-hint annotations (Big-O runtime check)
+
+- **Date:** 2026-08-24
+- **Area:** `qa/typing`
+- **Focus:** Applied Big-O runtime check review covering static type-hint annotations.
+
