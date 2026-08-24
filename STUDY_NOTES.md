@@ -836,3 +836,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/pathlib`
 - **Focus:** Applied Pythonic idiom notes review covering pathlib traversal & safe writes.
 
+### Static type-hint annotations (concise reference)
+
+- **Date:** 2026-08-24
+- **Area:** `qa/typing`
+- **Focus:** Applied concise reference review covering static type-hint annotations.
+
