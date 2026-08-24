@@ -860,3 +860,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/lists`
 - **Focus:** Applied Pythonic idiom notes review covering list comprehension & aliasing.
 
+### Deque BFS & defaultdict grouping (lazy vs eager memory notes)
+
+- **Date:** 2026-08-24
+- **Area:** `stdlib/collections`
+- **Focus:** Applied lazy vs eager memory notes review covering deque bfs & defaultdict grouping.
+
