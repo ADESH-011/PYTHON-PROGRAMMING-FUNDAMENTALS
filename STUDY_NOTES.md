@@ -902,3 +902,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/dicts`
 - **Focus:** Applied stdlib helper review review covering dict grouping & counter workflows.
 
+### Recursion base cases & memoization (edge-case matrix)
+
+- **Date:** 2026-08-30
+- **Area:** `core/recursion`
+- **Focus:** Applied edge-case matrix review covering recursion base cases & memoization.
+
