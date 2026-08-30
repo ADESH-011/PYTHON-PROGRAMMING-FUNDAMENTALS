@@ -896,3 +896,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/pytest`
 - **Focus:** Applied Pythonic idiom notes review covering parametrized pytest case design.
 
+### Dict grouping & Counter workflows (stdlib helper review)
+
+- **Date:** 2026-08-30
+- **Area:** `core/dicts`
+- **Focus:** Applied stdlib helper review review covering dict grouping & counter workflows.
+
