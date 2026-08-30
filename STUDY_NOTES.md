@@ -890,3 +890,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/pathlib`
 - **Focus:** Applied common bug checklist review covering pathlib traversal & safe writes.
 
+### Parametrized pytest case design (Pythonic idiom notes)
+
+- **Date:** 2026-08-30
+- **Area:** `qa/pytest`
+- **Focus:** Applied Pythonic idiom notes review covering parametrized pytest case design.
+
