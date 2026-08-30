@@ -908,3 +908,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/recursion`
 - **Focus:** Applied edge-case matrix review covering recursion base cases & memoization.
 
+### Composition & Protocol typing (lazy vs eager memory notes)
+
+- **Date:** 2026-08-30
+- **Area:** `oop/design`
+- **Focus:** Applied lazy vs eager memory notes review covering composition & protocol typing.
+
