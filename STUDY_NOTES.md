@@ -938,3 +938,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/itertools`
 - **Focus:** Applied lazy vs eager memory notes review covering lazy itertools & generator pipelines.
 
+### Composition & Protocol typing (traceback reading notes)
+
+- **Date:** 2026-08-31
+- **Area:** `oop/design`
+- **Focus:** Applied traceback reading notes review covering composition & protocol typing.
+
