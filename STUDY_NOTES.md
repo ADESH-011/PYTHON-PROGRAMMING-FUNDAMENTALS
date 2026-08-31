@@ -920,3 +920,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/design`
 - **Focus:** Applied edge-case matrix review covering composition & protocol typing.
 
+### bisect & heapq top-k patterns (Pythonic idiom notes)
+
+- **Date:** 2026-08-31
+- **Area:** `dsa/bisect-heap`
+- **Focus:** Applied Pythonic idiom notes review covering bisect & heapq top-k patterns.
+
