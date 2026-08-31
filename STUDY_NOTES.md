@@ -926,3 +926,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `dsa/bisect-heap`
 - **Focus:** Applied Pythonic idiom notes review covering bisect & heapq top-k patterns.
 
+### List comprehension & aliasing (common bug checklist)
+
+- **Date:** 2026-08-31
+- **Area:** `core/lists`
+- **Focus:** Applied common bug checklist review covering list comprehension & aliasing.
+
