@@ -914,3 +914,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/design`
 - **Focus:** Applied lazy vs eager memory notes review covering composition & protocol typing.
 
+### Composition & Protocol typing (edge-case matrix)
+
+- **Date:** 2026-08-31
+- **Area:** `oop/design`
+- **Focus:** Applied edge-case matrix review covering composition & protocol typing.
+
