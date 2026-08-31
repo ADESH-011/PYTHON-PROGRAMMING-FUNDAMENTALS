@@ -932,3 +932,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/lists`
 - **Focus:** Applied common bug checklist review covering list comprehension & aliasing.
 
+### Lazy itertools & generator pipelines (lazy vs eager memory notes)
+
+- **Date:** 2026-08-31
+- **Area:** `stdlib/itertools`
+- **Focus:** Applied lazy vs eager memory notes review covering lazy itertools & generator pipelines.
+
