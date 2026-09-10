@@ -956,3 +956,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/recursion`
 - **Focus:** Applied quick revision points review covering recursion base cases & memoization.
 
+### Specific exception handling & chaining (lazy vs eager memory notes)
+
+- **Date:** 2026-09-10
+- **Area:** `io/errors`
+- **Focus:** Applied lazy vs eager memory notes review covering specific exception handling & chaining.
+
