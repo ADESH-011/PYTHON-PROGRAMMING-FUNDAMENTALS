@@ -38,3 +38,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `identity-vs-eq`
 - **Note:** Reserve `is`/`is not` for singletons (`None`, sentinels) and use `==` for value equality checks.
 
+## CH-9-OOPS-2 edge-case checklist
+
+- **Date:** 2026-09-10
+- **Topic:** `ch-9-oops-2-edges`
+- **Note:** Listed boundary inputs to verify for `CH-9-OOPS-2`: empty input, duplicates, invalid types, and exception paths.
+
