@@ -32,3 +32,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `any-all`
 - **Note:** Pass generator expressions like `any(p(x) for x in xs)` so evaluation stops on the first matching item.
 
+## Distinguishing is from ==
+
+- **Date:** 2026-09-10
+- **Topic:** `identity-vs-eq`
+- **Note:** Reserve `is`/`is not` for singletons (`None`, sentinels) and use `==` for value equality checks.
+
