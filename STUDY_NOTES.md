@@ -950,3 +950,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `dsa/bisect-heap`
 - **Focus:** Applied lazy vs eager memory notes review covering bisect & heapq top-k patterns.
 
+### Recursion base cases & memoization (quick revision points)
+
+- **Date:** 2026-09-10
+- **Area:** `core/recursion`
+- **Focus:** Applied quick revision points review covering recursion base cases & memoization.
+
