@@ -944,3 +944,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/design`
 - **Focus:** Applied traceback reading notes review covering composition & protocol typing.
 
+### bisect & heapq top-k patterns (lazy vs eager memory notes)
+
+- **Date:** 2026-09-10
+- **Area:** `dsa/bisect-heap`
+- **Focus:** Applied lazy vs eager memory notes review covering bisect & heapq top-k patterns.
+
