@@ -962,3 +962,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/errors`
 - **Focus:** Applied lazy vs eager memory notes review covering specific exception handling & chaining.
 
+### String slicing & normalization (edge-case matrix)
+
+- **Date:** 2026-09-10
+- **Area:** `core/strings`
+- **Focus:** Applied edge-case matrix review covering string slicing & normalization.
+
