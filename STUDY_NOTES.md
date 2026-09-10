@@ -968,3 +968,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/strings`
 - **Focus:** Applied edge-case matrix review covering string slicing & normalization.
 
+### List comprehension & aliasing (lazy vs eager memory notes)
+
+- **Date:** 2026-09-10
+- **Area:** `core/lists`
+- **Focus:** Applied lazy vs eager memory notes review covering list comprehension & aliasing.
+
