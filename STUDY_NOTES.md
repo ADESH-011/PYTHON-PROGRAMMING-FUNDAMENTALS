@@ -50,3 +50,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `copy-deepcopy`
 - **Note:** Only call `copy.deepcopy` when nested mutable containers must be fully isolated; prefer explicit immutable rebuilds.
 
+## CH-1-Intro Pythonic idioms review
+
+- **Date:** 2026-09-11
+- **Topic:** `ch-1-intro-idioms`
+- **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-1-Intro` (expressions, print formatting, and REPL checks).
+
