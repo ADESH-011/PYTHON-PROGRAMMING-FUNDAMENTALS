@@ -44,3 +44,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-9-oops-2-edges`
 - **Note:** Listed boundary inputs to verify for `CH-9-OOPS-2`: empty input, duplicates, invalid types, and exception paths.
 
+## Shallow vs deep copying cost
+
+- **Date:** 2026-09-11
+- **Topic:** `copy-deepcopy`
+- **Note:** Only call `copy.deepcopy` when nested mutable containers must be fully isolated; prefer explicit immutable rebuilds.
+
