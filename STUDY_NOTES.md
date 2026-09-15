@@ -980,3 +980,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `dsa/bisect-heap`
 - **Focus:** Applied edge-case matrix review covering bisect & heapq top-k patterns.
 
+### Specific exception handling & chaining (common bug checklist)
+
+- **Date:** 2026-09-15
+- **Area:** `io/errors`
+- **Focus:** Applied common bug checklist review covering specific exception handling & chaining.
+
