@@ -974,3 +974,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/lists`
 - **Focus:** Applied lazy vs eager memory notes review covering list comprehension & aliasing.
 
+### bisect & heapq top-k patterns (edge-case matrix)
+
+- **Date:** 2026-09-15
+- **Area:** `dsa/bisect-heap`
+- **Focus:** Applied edge-case matrix review covering bisect & heapq top-k patterns.
+
