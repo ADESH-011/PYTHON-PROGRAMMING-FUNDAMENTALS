@@ -986,3 +986,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/errors`
 - **Focus:** Applied common bug checklist review covering specific exception handling & chaining.
 
+### Recursion base cases & memoization (common bug checklist)
+
+- **Date:** 2026-09-15
+- **Area:** `core/recursion`
+- **Focus:** Applied common bug checklist review covering recursion base cases & memoization.
+
