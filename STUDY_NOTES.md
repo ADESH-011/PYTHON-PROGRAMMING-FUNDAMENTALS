@@ -998,3 +998,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/strings`
 - **Focus:** Applied snippet walkthrough review covering string slicing & normalization.
 
+### Closures, *args & keyword-only APIs (Pythonic idiom notes)
+
+- **Date:** 2026-09-20
+- **Area:** `core/functions`
+- **Focus:** Applied Pythonic idiom notes review covering closures, *args & keyword-only apis.
+
