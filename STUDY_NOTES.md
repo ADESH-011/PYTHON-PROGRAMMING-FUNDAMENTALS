@@ -1010,3 +1010,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/lists`
 - **Focus:** Applied snippet walkthrough review covering list comprehension & aliasing.
 
+### Deque BFS & defaultdict grouping (stdlib helper review)
+
+- **Date:** 2026-09-20
+- **Area:** `stdlib/collections`
+- **Focus:** Applied stdlib helper review review covering deque bfs & defaultdict grouping.
+
