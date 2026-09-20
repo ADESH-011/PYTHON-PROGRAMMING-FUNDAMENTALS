@@ -56,3 +56,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-1-intro-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-1-Intro` (expressions, print formatting, and REPL checks).
 
+## Custom sorting with key and Timsort
+
+- **Date:** 2026-09-20
+- **Topic:** `sort-key`
+- **Note:** Python's Timsort is stable—sort by secondary key first, then primary key, or return tuples from `key=`.
+
