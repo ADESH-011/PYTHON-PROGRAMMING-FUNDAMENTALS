@@ -992,3 +992,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/recursion`
 - **Focus:** Applied common bug checklist review covering recursion base cases & memoization.
 
+### String slicing & normalization (snippet walkthrough)
+
+- **Date:** 2026-09-20
+- **Area:** `core/strings`
+- **Focus:** Applied snippet walkthrough review covering string slicing & normalization.
+
