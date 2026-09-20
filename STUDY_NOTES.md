@@ -62,3 +62,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `sort-key`
 - **Note:** Python's Timsort is stable—sort by secondary key first, then primary key, or return tuples from `key=`.
 
+## Insertion-ordered dictionaries
+
+- **Date:** 2026-09-20
+- **Topic:** `insertion-order`
+- **Note:** Standard `dict` preserves insertion order since Python 3.7; use `collections.OrderedDict` only for `move_to_end`.
+
