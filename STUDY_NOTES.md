@@ -1028,3 +1028,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/functions`
 - **Focus:** Applied edge-case matrix review covering closures, *args & keyword-only apis.
 
+### UTF-8 CSV/JSON round-trip checks (invalid-input handling)
+
+- **Date:** 2026-09-25
+- **Area:** `io/csv-json`
+- **Focus:** Applied invalid-input handling review covering utf-8 csv/json round-trip checks.
+
