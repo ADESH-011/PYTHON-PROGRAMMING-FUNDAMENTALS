@@ -68,3 +68,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `insertion-order`
 - **Note:** Standard `dict` preserves insertion order since Python 3.7; use `collections.OrderedDict` only for `move_to_end`.
 
+## Python-Mini-Project(08) Pythonic idioms review
+
+- **Date:** 2026-09-25
+- **Topic:** `python-mini-project(08)-idioms`
+- **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `Python-Mini-Project(08)` (handling missing files gracefully).
+
