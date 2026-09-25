@@ -1034,3 +1034,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/csv-json`
 - **Focus:** Applied invalid-input handling review covering utf-8 csv/json round-trip checks.
 
+### Dict grouping & Counter workflows (snippet walkthrough)
+
+- **Date:** 2026-09-25
+- **Area:** `core/dicts`
+- **Focus:** Applied snippet walkthrough review covering dict grouping & counter workflows.
+
