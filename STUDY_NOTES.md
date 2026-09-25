@@ -1016,3 +1016,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/collections`
 - **Focus:** Applied stdlib helper review review covering deque bfs & defaultdict grouping.
 
+### Composition & Protocol typing (Pythonic idiom notes)
+
+- **Date:** 2026-09-25
+- **Area:** `oop/design`
+- **Focus:** Applied Pythonic idiom notes review covering composition & protocol typing.
+
