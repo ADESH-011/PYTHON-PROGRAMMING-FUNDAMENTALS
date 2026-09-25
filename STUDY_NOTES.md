@@ -1022,3 +1022,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/design`
 - **Focus:** Applied Pythonic idiom notes review covering composition & protocol typing.
 
+### Closures, *args & keyword-only APIs (edge-case matrix)
+
+- **Date:** 2026-09-25
+- **Area:** `core/functions`
+- **Focus:** Applied edge-case matrix review covering closures, *args & keyword-only apis.
+
