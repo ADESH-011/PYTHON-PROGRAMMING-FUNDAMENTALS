@@ -1052,3 +1052,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/dicts`
 - **Focus:** Applied common bug checklist review covering dict grouping & counter workflows.
 
+### Set algebra & O(1) lookups (decomposition notes)
+
+- **Date:** 2026-09-26
+- **Area:** `core/sets`
+- **Focus:** Applied decomposition notes review covering set algebra & o(1) lookups.
+
