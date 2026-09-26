@@ -1040,3 +1040,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/dicts`
 - **Focus:** Applied snippet walkthrough review covering dict grouping & counter workflows.
 
+### Closures, *args & keyword-only APIs (snippet walkthrough)
+
+- **Date:** 2026-09-26
+- **Area:** `core/functions`
+- **Focus:** Applied snippet walkthrough review covering closures, *args & keyword-only apis.
+
