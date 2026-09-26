@@ -1046,3 +1046,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/functions`
 - **Focus:** Applied snippet walkthrough review covering closures, *args & keyword-only apis.
 
+### Dict grouping & Counter workflows (common bug checklist)
+
+- **Date:** 2026-09-26
+- **Area:** `core/dicts`
+- **Focus:** Applied common bug checklist review covering dict grouping & counter workflows.
+
