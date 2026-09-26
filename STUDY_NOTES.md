@@ -1058,3 +1058,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/sets`
 - **Focus:** Applied decomposition notes review covering set algebra & o(1) lookups.
 
+### Set algebra & O(1) lookups (lazy vs eager memory notes)
+
+- **Date:** 2026-09-26
+- **Area:** `core/sets`
+- **Focus:** Applied lazy vs eager memory notes review covering set algebra & o(1) lookups.
+
