@@ -1070,3 +1070,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/functions`
 - **Focus:** Applied quick revision points review covering closures, *args & keyword-only apis.
 
+### UTF-8 CSV/JSON round-trip checks (stdlib helper review)
+
+- **Date:** 2026-09-26
+- **Area:** `io/csv-json`
+- **Focus:** Applied stdlib helper review review covering utf-8 csv/json round-trip checks.
+
