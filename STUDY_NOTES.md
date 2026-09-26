@@ -1064,3 +1064,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/sets`
 - **Focus:** Applied lazy vs eager memory notes review covering set algebra & o(1) lookups.
 
+### Closures, *args & keyword-only APIs (quick revision points)
+
+- **Date:** 2026-09-26
+- **Area:** `core/functions`
+- **Focus:** Applied quick revision points review covering closures, *args & keyword-only apis.
+
