@@ -86,3 +86,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(02)-walkthrough`
 - **Note:** Documented revision notes for `Python-Mini-Project(02)` covering edge-case handling on invalid entries.
 
+## Keeping __eq__ and __hash__ consistent
+
+- **Date:** 2026-09-27
+- **Topic:** `equality-hash`
+- **Note:** Objects comparing equal must produce equal hashes; avoid hashing mutable fields used in sets or dict keys.
+
