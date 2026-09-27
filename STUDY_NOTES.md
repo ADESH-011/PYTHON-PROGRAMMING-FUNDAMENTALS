@@ -80,3 +80,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(04)-walkthrough`
 - **Note:** Documented revision notes for `Python-Mini-Project(04)` covering splitting helpers for readability.
 
+## Python-Mini-Project(02) walkthrough: edge-case handling on invalid entries
+
+- **Date:** 2026-09-27
+- **Topic:** `python-mini-project(02)-walkthrough`
+- **Note:** Documented revision notes for `Python-Mini-Project(02)` covering edge-case handling on invalid entries.
+
