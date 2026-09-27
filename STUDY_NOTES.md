@@ -74,3 +74,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(08)-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `Python-Mini-Project(08)` (handling missing files gracefully).
 
+## Python-Mini-Project(04) walkthrough: splitting helpers for readability
+
+- **Date:** 2026-09-27
+- **Topic:** `python-mini-project(04)-walkthrough`
+- **Note:** Documented revision notes for `Python-Mini-Project(04)` covering splitting helpers for readability.
+
