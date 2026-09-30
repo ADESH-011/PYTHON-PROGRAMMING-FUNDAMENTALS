@@ -92,3 +92,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `equality-hash`
 - **Note:** Objects comparing equal must produce equal hashes; avoid hashing mutable fields used in sets or dict keys.
 
+## Binary search with bisect module
+
+- **Date:** 2026-09-30
+- **Topic:** `bisect-search`
+- **Note:** Use `bisect_left`/`bisect_right` on sorted lists for clean boundary lookups and insertion indices.
+
