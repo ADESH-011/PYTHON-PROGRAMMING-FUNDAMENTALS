@@ -98,3 +98,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `bisect-search`
 - **Note:** Use `bisect_left`/`bisect_right` on sorted lists for clean boundary lookups and insertion indices.
 
+## Late binding inside closures
+
+- **Date:** 2026-09-30
+- **Topic:** `closures`
+- **Note:** Loop lambdas capture the variable cell; bind `lambda x, i=i: ...` or use `functools.partial` to snapshot values.
+
