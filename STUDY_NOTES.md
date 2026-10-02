@@ -104,3 +104,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `closures`
 - **Note:** Loop lambdas capture the variable cell; bind `lambda x, i=i: ...` or use `functools.partial` to snapshot values.
 
+## Python-Mini-Project(07) time and space notes
+
+- **Date:** 2026-10-02
+- **Topic:** `python-mini-project(07)-complexity`
+- **Note:** Reviewed list/dict/set operation costs and memory footprint across `Python-Mini-Project(07)`.
+
