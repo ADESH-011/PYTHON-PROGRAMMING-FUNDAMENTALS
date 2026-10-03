@@ -1088,3 +1088,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/lists`
 - **Focus:** Applied invalid-input handling review covering list comprehension & aliasing.
 
+### String slicing & normalization (lazy vs eager memory notes)
+
+- **Date:** 2026-10-03
+- **Area:** `core/strings`
+- **Focus:** Applied lazy vs eager memory notes review covering string slicing & normalization.
+
