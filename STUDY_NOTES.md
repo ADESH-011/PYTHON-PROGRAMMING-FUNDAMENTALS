@@ -1100,3 +1100,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/lists`
 - **Focus:** Applied traceback reading notes review covering list comprehension & aliasing.
 
+### Dataclasses, __repr__ & slots (Pythonic idiom notes)
+
+- **Date:** 2026-10-03
+- **Area:** `oop/classes`
+- **Focus:** Applied Pythonic idiom notes review covering dataclasses, __repr__ & slots.
+
