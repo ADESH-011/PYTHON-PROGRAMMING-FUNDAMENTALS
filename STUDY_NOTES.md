@@ -1082,3 +1082,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/design`
 - **Focus:** Applied stdlib helper review review covering composition & protocol typing.
 
+### List comprehension & aliasing (invalid-input handling)
+
+- **Date:** 2026-10-03
+- **Area:** `core/lists`
+- **Focus:** Applied invalid-input handling review covering list comprehension & aliasing.
+
