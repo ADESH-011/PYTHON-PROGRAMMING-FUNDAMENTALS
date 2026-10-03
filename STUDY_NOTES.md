@@ -1112,3 +1112,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/errors`
 - **Focus:** Applied invalid-input handling review covering specific exception handling & chaining.
 
+### Specific exception handling & chaining (stdlib helper review)
+
+- **Date:** 2026-10-03
+- **Area:** `io/errors`
+- **Focus:** Applied stdlib helper review review covering specific exception handling & chaining.
+
