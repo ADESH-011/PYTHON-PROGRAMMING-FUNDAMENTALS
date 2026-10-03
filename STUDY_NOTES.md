@@ -1154,3 +1154,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/collections`
 - **Focus:** Applied traceback reading notes review covering deque bfs & defaultdict grouping.
 
+### Lazy itertools & generator pipelines (common bug checklist)
+
+- **Date:** 2026-10-03
+- **Area:** `stdlib/itertools`
+- **Focus:** Applied common bug checklist review covering lazy itertools & generator pipelines.
+
