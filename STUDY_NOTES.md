@@ -1094,3 +1094,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/strings`
 - **Focus:** Applied lazy vs eager memory notes review covering string slicing & normalization.
 
+### List comprehension & aliasing (traceback reading notes)
+
+- **Date:** 2026-10-03
+- **Area:** `core/lists`
+- **Focus:** Applied traceback reading notes review covering list comprehension & aliasing.
+
