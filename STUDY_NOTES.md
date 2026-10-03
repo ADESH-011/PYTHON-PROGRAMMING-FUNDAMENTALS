@@ -1142,3 +1142,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/itertools`
 - **Focus:** Applied Pythonic idiom notes review covering lazy itertools & generator pipelines.
 
+### List comprehension & aliasing (quick revision points)
+
+- **Date:** 2026-10-03
+- **Area:** `core/lists`
+- **Focus:** Applied quick revision points review covering list comprehension & aliasing.
+
