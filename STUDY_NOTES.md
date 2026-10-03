@@ -1130,3 +1130,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/csv-json`
 - **Focus:** Applied edge-case matrix review covering utf-8 csv/json round-trip checks.
 
+### Dataclasses, __repr__ & slots (snippet walkthrough)
+
+- **Date:** 2026-10-03
+- **Area:** `oop/classes`
+- **Focus:** Applied snippet walkthrough review covering dataclasses, __repr__ & slots.
+
