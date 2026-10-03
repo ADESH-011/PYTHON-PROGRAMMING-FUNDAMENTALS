@@ -1148,3 +1148,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/lists`
 - **Focus:** Applied quick revision points review covering list comprehension & aliasing.
 
+### Deque BFS & defaultdict grouping (traceback reading notes)
+
+- **Date:** 2026-10-03
+- **Area:** `stdlib/collections`
+- **Focus:** Applied traceback reading notes review covering deque bfs & defaultdict grouping.
+
