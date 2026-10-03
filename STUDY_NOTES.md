@@ -1166,3 +1166,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/lists`
 - **Focus:** Applied concise reference review covering list comprehension & aliasing.
 
+### Static type-hint annotations (invalid-input handling)
+
+- **Date:** 2026-10-03
+- **Area:** `qa/typing`
+- **Focus:** Applied invalid-input handling review covering static type-hint annotations.
+
