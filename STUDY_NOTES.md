@@ -1076,3 +1076,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/csv-json`
 - **Focus:** Applied stdlib helper review review covering utf-8 csv/json round-trip checks.
 
+### Composition & Protocol typing (stdlib helper review)
+
+- **Date:** 2026-10-03
+- **Area:** `oop/design`
+- **Focus:** Applied stdlib helper review review covering composition & protocol typing.
+
