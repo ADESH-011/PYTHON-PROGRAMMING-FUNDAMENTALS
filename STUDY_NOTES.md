@@ -110,3 +110,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(07)-complexity`
 - **Note:** Reviewed list/dict/set operation costs and memory footprint across `Python-Mini-Project(07)`.
 
+## Strict JSON serialization options
+
+- **Date:** 2026-10-03
+- **Topic:** `json-strict`
+- **Note:** Use `json.dumps(obj, indent=2, sort_keys=True, ensure_ascii=False)` for readable, deterministic UTF-8 dumps.
+
