@@ -1160,3 +1160,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/itertools`
 - **Focus:** Applied common bug checklist review covering lazy itertools & generator pipelines.
 
+### List comprehension & aliasing (concise reference)
+
+- **Date:** 2026-10-03
+- **Area:** `core/lists`
+- **Focus:** Applied concise reference review covering list comprehension & aliasing.
+
