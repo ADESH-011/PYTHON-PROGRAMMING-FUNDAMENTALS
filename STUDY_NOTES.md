@@ -1136,3 +1136,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/classes`
 - **Focus:** Applied snippet walkthrough review covering dataclasses, __repr__ & slots.
 
+### Lazy itertools & generator pipelines (Pythonic idiom notes)
+
+- **Date:** 2026-10-03
+- **Area:** `stdlib/itertools`
+- **Focus:** Applied Pythonic idiom notes review covering lazy itertools & generator pipelines.
+
