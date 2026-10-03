@@ -1118,3 +1118,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/errors`
 - **Focus:** Applied stdlib helper review review covering specific exception handling & chaining.
 
+### Dataclasses, __repr__ & slots (traceback reading notes)
+
+- **Date:** 2026-10-03
+- **Area:** `oop/classes`
+- **Focus:** Applied traceback reading notes review covering dataclasses, __repr__ & slots.
+
