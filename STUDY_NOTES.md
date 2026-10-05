@@ -116,3 +116,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `json-strict`
 - **Note:** Use `json.dumps(obj, indent=2, sort_keys=True, ensure_ascii=False)` for readable, deterministic UTF-8 dumps.
 
+## CH-6-Functions time and space notes
+
+- **Date:** 2026-10-05
+- **Topic:** `ch-6-functions-complexity`
+- **Note:** Reviewed list/dict/set operation costs and memory footprint across `CH-6-Functions`.
+
