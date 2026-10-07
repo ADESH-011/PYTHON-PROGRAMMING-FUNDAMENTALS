@@ -128,3 +128,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(01)-edges`
 - **Note:** Listed boundary inputs to verify for `Python-Mini-Project(01)`: empty input, duplicates, invalid types, and exception paths.
 
+## CH-4-Dicts-Sets Pythonic idioms review
+
+- **Date:** 2026-10-07
+- **Topic:** `ch-4-dicts-sets-idioms`
+- **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-4-Dicts-Sets` (hashing semantics and frequency maps).
+
