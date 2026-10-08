@@ -1220,3 +1220,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/itertools`
 - **Focus:** Applied Big-O runtime check review covering lazy itertools & generator pipelines.
 
+### Deque BFS & defaultdict grouping (quick revision points)
+
+- **Date:** 2026-10-08
+- **Area:** `stdlib/collections`
+- **Focus:** Applied quick revision points review covering deque bfs & defaultdict grouping.
+
