@@ -1232,3 +1232,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/strings`
 - **Focus:** Applied decomposition notes review covering string slicing & normalization.
 
+### Dict grouping & Counter workflows (lazy vs eager memory notes)
+
+- **Date:** 2026-10-08
+- **Area:** `core/dicts`
+- **Focus:** Applied lazy vs eager memory notes review covering dict grouping & counter workflows.
+
