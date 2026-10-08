@@ -1184,3 +1184,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/classes`
 - **Focus:** Applied Big-O runtime check review covering dataclasses, __repr__ & slots.
 
+### Lazy itertools & generator pipelines (decomposition notes)
+
+- **Date:** 2026-10-08
+- **Area:** `stdlib/itertools`
+- **Focus:** Applied decomposition notes review covering lazy itertools & generator pipelines.
+
