@@ -1226,3 +1226,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/collections`
 - **Focus:** Applied quick revision points review covering deque bfs & defaultdict grouping.
 
+### String slicing & normalization (decomposition notes)
+
+- **Date:** 2026-10-08
+- **Area:** `core/strings`
+- **Focus:** Applied decomposition notes review covering string slicing & normalization.
+
