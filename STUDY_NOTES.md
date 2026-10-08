@@ -1190,3 +1190,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/itertools`
 - **Focus:** Applied decomposition notes review covering lazy itertools & generator pipelines.
 
+### Lazy itertools & generator pipelines (concise reference)
+
+- **Date:** 2026-10-08
+- **Area:** `stdlib/itertools`
+- **Focus:** Applied concise reference review covering lazy itertools & generator pipelines.
+
