@@ -1202,3 +1202,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/functions`
 - **Focus:** Applied lazy vs eager memory notes review covering closures, *args & keyword-only apis.
 
+### String slicing & normalization (invalid-input handling)
+
+- **Date:** 2026-10-08
+- **Area:** `core/strings`
+- **Focus:** Applied invalid-input handling review covering string slicing & normalization.
+
