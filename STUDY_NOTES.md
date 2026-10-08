@@ -1208,3 +1208,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/strings`
 - **Focus:** Applied invalid-input handling review covering string slicing & normalization.
 
+### Closures, *args & keyword-only APIs (traceback reading notes)
+
+- **Date:** 2026-10-08
+- **Area:** `core/functions`
+- **Focus:** Applied traceback reading notes review covering closures, *args & keyword-only apis.
+
