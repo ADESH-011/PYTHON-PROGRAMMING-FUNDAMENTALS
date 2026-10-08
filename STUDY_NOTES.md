@@ -140,3 +140,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `unpacking`
 - **Note:** Split sequences cleanly with `head, *middle, tail = seq` and forward options using `**kwargs`.
 
+## Python-Mini-Project(09) Pythonic idioms review
+
+- **Date:** 2026-10-08
+- **Topic:** `python-mini-project(09)-idioms`
+- **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `Python-Mini-Project(09)` (improving output formatting clarity).
+
