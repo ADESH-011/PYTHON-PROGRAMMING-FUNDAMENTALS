@@ -134,3 +134,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-4-dicts-sets-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-4-Dicts-Sets` (hashing semantics and frequency maps).
 
+## Star unpacking in assignments and calls
+
+- **Date:** 2026-10-08
+- **Topic:** `unpacking`
+- **Note:** Split sequences cleanly with `head, *middle, tail = seq` and forward options using `**kwargs`.
+
