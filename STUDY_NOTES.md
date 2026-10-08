@@ -1172,3 +1172,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/typing`
 - **Focus:** Applied invalid-input handling review covering static type-hint annotations.
 
+### UTF-8 CSV/JSON round-trip checks (lazy vs eager memory notes)
+
+- **Date:** 2026-10-08
+- **Area:** `io/csv-json`
+- **Focus:** Applied lazy vs eager memory notes review covering utf-8 csv/json round-trip checks.
+
