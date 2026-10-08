@@ -1196,3 +1196,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/itertools`
 - **Focus:** Applied concise reference review covering lazy itertools & generator pipelines.
 
+### Closures, *args & keyword-only APIs (lazy vs eager memory notes)
+
+- **Date:** 2026-10-08
+- **Area:** `core/functions`
+- **Focus:** Applied lazy vs eager memory notes review covering closures, *args & keyword-only apis.
+
