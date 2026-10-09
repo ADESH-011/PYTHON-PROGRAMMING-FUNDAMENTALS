@@ -1244,3 +1244,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/pytest`
 - **Focus:** Applied lazy vs eager memory notes review covering parametrized pytest case design.
 
+### Static type-hint annotations (common bug checklist)
+
+- **Date:** 2026-10-09
+- **Area:** `qa/typing`
+- **Focus:** Applied common bug checklist review covering static type-hint annotations.
+
