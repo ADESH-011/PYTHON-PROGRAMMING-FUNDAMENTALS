@@ -1238,3 +1238,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/dicts`
 - **Focus:** Applied lazy vs eager memory notes review covering dict grouping & counter workflows.
 
+### Parametrized pytest case design (lazy vs eager memory notes)
+
+- **Date:** 2026-10-09
+- **Area:** `qa/pytest`
+- **Focus:** Applied lazy vs eager memory notes review covering parametrized pytest case design.
+
