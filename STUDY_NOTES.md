@@ -1250,3 +1250,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/typing`
 - **Focus:** Applied common bug checklist review covering static type-hint annotations.
 
+### Set algebra & O(1) lookups (common bug checklist)
+
+- **Date:** 2026-10-09
+- **Area:** `core/sets`
+- **Focus:** Applied common bug checklist review covering set algebra & o(1) lookups.
+
