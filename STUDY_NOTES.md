@@ -1256,3 +1256,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/sets`
 - **Focus:** Applied common bug checklist review covering set algebra & o(1) lookups.
 
+### Dataclasses, __repr__ & slots (lazy vs eager memory notes)
+
+- **Date:** 2026-10-10
+- **Area:** `oop/classes`
+- **Focus:** Applied lazy vs eager memory notes review covering dataclasses, __repr__ & slots.
+
