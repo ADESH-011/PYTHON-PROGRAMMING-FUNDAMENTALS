@@ -1304,3 +1304,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/classes`
 - **Focus:** Applied edge-case matrix review covering dataclasses, __repr__ & slots.
 
+### Dict grouping & Counter workflows (edge-case matrix)
+
+- **Date:** 2026-10-10
+- **Area:** `core/dicts`
+- **Focus:** Applied edge-case matrix review covering dict grouping & counter workflows.
+
