@@ -1298,3 +1298,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `dsa/bisect-heap`
 - **Focus:** Applied concise reference review covering bisect & heapq top-k patterns.
 
+### Dataclasses, __repr__ & slots (edge-case matrix)
+
+- **Date:** 2026-10-10
+- **Area:** `oop/classes`
+- **Focus:** Applied edge-case matrix review covering dataclasses, __repr__ & slots.
+
