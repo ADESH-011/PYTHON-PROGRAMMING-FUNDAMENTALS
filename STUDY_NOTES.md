@@ -1292,3 +1292,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `dsa/bisect-heap`
 - **Focus:** Applied traceback reading notes review covering bisect & heapq top-k patterns.
 
+### bisect & heapq top-k patterns (concise reference)
+
+- **Date:** 2026-10-10
+- **Area:** `dsa/bisect-heap`
+- **Focus:** Applied concise reference review covering bisect & heapq top-k patterns.
+
