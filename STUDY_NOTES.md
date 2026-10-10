@@ -1286,3 +1286,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/errors`
 - **Focus:** Applied Big-O runtime check review covering specific exception handling & chaining.
 
+### bisect & heapq top-k patterns (traceback reading notes)
+
+- **Date:** 2026-10-10
+- **Area:** `dsa/bisect-heap`
+- **Focus:** Applied traceback reading notes review covering bisect & heapq top-k patterns.
+
