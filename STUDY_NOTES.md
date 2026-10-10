@@ -1280,3 +1280,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/strings`
 - **Focus:** Applied Big-O runtime check review covering string slicing & normalization.
 
+### Specific exception handling & chaining (Big-O runtime check)
+
+- **Date:** 2026-10-10
+- **Area:** `io/errors`
+- **Focus:** Applied Big-O runtime check review covering specific exception handling & chaining.
+
