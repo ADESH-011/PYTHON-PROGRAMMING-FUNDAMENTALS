@@ -1274,3 +1274,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/typing`
 - **Focus:** Applied stdlib helper review review covering static type-hint annotations.
 
+### String slicing & normalization (Big-O runtime check)
+
+- **Date:** 2026-10-10
+- **Area:** `core/strings`
+- **Focus:** Applied Big-O runtime check review covering string slicing & normalization.
+
