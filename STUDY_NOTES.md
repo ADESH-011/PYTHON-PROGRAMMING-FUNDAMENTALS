@@ -1268,3 +1268,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/dicts`
 - **Focus:** Applied Big-O runtime check review covering dict grouping & counter workflows.
 
+### Static type-hint annotations (stdlib helper review)
+
+- **Date:** 2026-10-10
+- **Area:** `qa/typing`
+- **Focus:** Applied stdlib helper review review covering static type-hint annotations.
+
