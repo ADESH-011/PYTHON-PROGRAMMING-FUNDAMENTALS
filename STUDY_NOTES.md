@@ -1328,3 +1328,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/errors`
 - **Focus:** Applied concise reference review covering specific exception handling & chaining.
 
+### Set algebra & O(1) lookups (edge-case matrix)
+
+- **Date:** 2026-10-12
+- **Area:** `core/sets`
+- **Focus:** Applied edge-case matrix review covering set algebra & o(1) lookups.
+
