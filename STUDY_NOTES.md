@@ -1340,3 +1340,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/design`
 - **Focus:** Applied decomposition notes review covering composition & protocol typing.
 
+### Pathlib traversal & safe writes (traceback reading notes)
+
+- **Date:** 2026-10-12
+- **Area:** `io/pathlib`
+- **Focus:** Applied traceback reading notes review covering pathlib traversal & safe writes.
+
