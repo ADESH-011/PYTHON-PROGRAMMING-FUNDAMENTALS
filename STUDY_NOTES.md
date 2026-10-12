@@ -1334,3 +1334,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/sets`
 - **Focus:** Applied edge-case matrix review covering set algebra & o(1) lookups.
 
+### Composition & Protocol typing (decomposition notes)
+
+- **Date:** 2026-10-12
+- **Area:** `oop/design`
+- **Focus:** Applied decomposition notes review covering composition & protocol typing.
+
