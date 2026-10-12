@@ -1322,3 +1322,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `dsa/bisect-heap`
 - **Focus:** Applied invalid-input handling review covering bisect & heapq top-k patterns.
 
+### Specific exception handling & chaining (concise reference)
+
+- **Date:** 2026-10-12
+- **Area:** `io/errors`
+- **Focus:** Applied concise reference review covering specific exception handling & chaining.
+
