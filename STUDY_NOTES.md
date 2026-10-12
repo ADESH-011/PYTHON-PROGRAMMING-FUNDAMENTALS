@@ -1310,3 +1310,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/dicts`
 - **Focus:** Applied edge-case matrix review covering dict grouping & counter workflows.
 
+### Composition & Protocol typing (quick revision points)
+
+- **Date:** 2026-10-12
+- **Area:** `oop/design`
+- **Focus:** Applied quick revision points review covering composition & protocol typing.
+
