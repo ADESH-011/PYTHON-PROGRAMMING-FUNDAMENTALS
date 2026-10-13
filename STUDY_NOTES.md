@@ -158,3 +158,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `decorators`
 - **Note:** Always decorate wrapper functions with `@functools.wraps(fn)` so `__name__` and docstrings stay intact.
 
+## Python-Mini-Project(03) time and space notes
+
+- **Date:** 2026-10-13
+- **Topic:** `python-mini-project(03)-complexity`
+- **Note:** Reviewed list/dict/set operation costs and memory footprint across `Python-Mini-Project(03)`.
+
