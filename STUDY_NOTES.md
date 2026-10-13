@@ -146,3 +146,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(09)-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `Python-Mini-Project(09)` (improving output formatting clarity).
 
+## O(1) membership checks with sets
+
+- **Date:** 2026-10-13
+- **Topic:** `set-lookup`
+- **Note:** Convert reference collections to `set`/`frozenset` before running repeated `in` checks inside hot loops.
+
