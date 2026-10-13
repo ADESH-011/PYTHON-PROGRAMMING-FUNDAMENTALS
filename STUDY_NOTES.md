@@ -152,3 +152,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `set-lookup`
 - **Note:** Convert reference collections to `set`/`frozenset` before running repeated `in` checks inside hot loops.
 
+## Preserving metadata with functools.wraps
+
+- **Date:** 2026-10-13
+- **Topic:** `decorators`
+- **Note:** Always decorate wrapper functions with `@functools.wraps(fn)` so `__name__` and docstrings stay intact.
+
