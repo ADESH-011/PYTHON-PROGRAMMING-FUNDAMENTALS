@@ -1346,3 +1346,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/pathlib`
 - **Focus:** Applied traceback reading notes review covering pathlib traversal & safe writes.
 
+### Specific exception handling & chaining (snippet walkthrough)
+
+- **Date:** 2026-10-15
+- **Area:** `io/errors`
+- **Focus:** Applied snippet walkthrough review covering specific exception handling & chaining.
+
