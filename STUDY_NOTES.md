@@ -1382,3 +1382,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/design`
 - **Focus:** Applied Big-O runtime check review covering composition & protocol typing.
 
+### Dict grouping & Counter workflows (decomposition notes)
+
+- **Date:** 2026-10-15
+- **Area:** `core/dicts`
+- **Focus:** Applied decomposition notes review covering dict grouping & counter workflows.
+
