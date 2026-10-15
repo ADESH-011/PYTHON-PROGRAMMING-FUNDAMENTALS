@@ -1376,3 +1376,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/typing`
 - **Focus:** Applied traceback reading notes review covering static type-hint annotations.
 
+### Composition & Protocol typing (Big-O runtime check)
+
+- **Date:** 2026-10-15
+- **Area:** `oop/design`
+- **Focus:** Applied Big-O runtime check review covering composition & protocol typing.
+
