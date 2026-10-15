@@ -1370,3 +1370,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/recursion`
 - **Focus:** Applied snippet walkthrough review covering recursion base cases & memoization.
 
+### Static type-hint annotations (traceback reading notes)
+
+- **Date:** 2026-10-15
+- **Area:** `qa/typing`
+- **Focus:** Applied traceback reading notes review covering static type-hint annotations.
+
