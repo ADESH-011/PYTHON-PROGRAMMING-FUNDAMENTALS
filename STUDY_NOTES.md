@@ -1352,3 +1352,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/errors`
 - **Focus:** Applied snippet walkthrough review covering specific exception handling & chaining.
 
+### UTF-8 CSV/JSON round-trip checks (traceback reading notes)
+
+- **Date:** 2026-10-15
+- **Area:** `io/csv-json`
+- **Focus:** Applied traceback reading notes review covering utf-8 csv/json round-trip checks.
+
