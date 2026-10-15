@@ -164,3 +164,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(03)-complexity`
 - **Note:** Reviewed list/dict/set operation costs and memory footprint across `Python-Mini-Project(03)`.
 
+## CH-3-Tuples-Lists Pythonic idioms review
+
+- **Date:** 2026-10-15
+- **Topic:** `ch-3-tuples-lists-idioms`
+- **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-3-Tuples-Lists` (mutability rules and unpacking idioms).
+
