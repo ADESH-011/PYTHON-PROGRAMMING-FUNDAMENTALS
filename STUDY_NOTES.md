@@ -170,3 +170,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-3-tuples-lists-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-3-Tuples-Lists` (mutability rules and unpacking idioms).
 
+## Keyword-only API boundaries
+
+- **Date:** 2026-10-17
+- **Topic:** `kw-only`
+- **Note:** Place `*` before boolean/config parameters so callers write `run(data, strict=True)` unambiguously.
+
