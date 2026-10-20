@@ -1436,3 +1436,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/functions`
 - **Focus:** Applied concise reference review covering closures, *args & keyword-only apis.
 
+### Dict grouping & Counter workflows (Pythonic idiom notes)
+
+- **Date:** 2026-10-20
+- **Area:** `core/dicts`
+- **Focus:** Applied Pythonic idiom notes review covering dict grouping & counter workflows.
+
