@@ -1406,3 +1406,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/strings`
 - **Focus:** Applied quick revision points review covering string slicing & normalization.
 
+### Static type-hint annotations (decomposition notes)
+
+- **Date:** 2026-10-20
+- **Area:** `qa/typing`
+- **Focus:** Applied decomposition notes review covering static type-hint annotations.
+
