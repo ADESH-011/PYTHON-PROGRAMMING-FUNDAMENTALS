@@ -1424,3 +1424,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/pathlib`
 - **Focus:** Applied edge-case matrix review covering pathlib traversal & safe writes.
 
+### Recursion base cases & memoization (traceback reading notes)
+
+- **Date:** 2026-10-20
+- **Area:** `core/recursion`
+- **Focus:** Applied traceback reading notes review covering recursion base cases & memoization.
+
