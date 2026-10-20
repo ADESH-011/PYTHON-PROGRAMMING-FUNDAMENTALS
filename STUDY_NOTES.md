@@ -1430,3 +1430,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/recursion`
 - **Focus:** Applied traceback reading notes review covering recursion base cases & memoization.
 
+### Closures, *args & keyword-only APIs (concise reference)
+
+- **Date:** 2026-10-20
+- **Area:** `core/functions`
+- **Focus:** Applied concise reference review covering closures, *args & keyword-only apis.
+
