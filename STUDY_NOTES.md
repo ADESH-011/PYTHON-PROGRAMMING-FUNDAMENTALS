@@ -1418,3 +1418,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/itertools`
 - **Focus:** Applied invalid-input handling review covering lazy itertools & generator pipelines.
 
+### Pathlib traversal & safe writes (edge-case matrix)
+
+- **Date:** 2026-10-20
+- **Area:** `io/pathlib`
+- **Focus:** Applied edge-case matrix review covering pathlib traversal & safe writes.
+
