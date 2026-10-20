@@ -1400,3 +1400,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/itertools`
 - **Focus:** Applied traceback reading notes review covering lazy itertools & generator pipelines.
 
+### String slicing & normalization (quick revision points)
+
+- **Date:** 2026-10-20
+- **Area:** `core/strings`
+- **Focus:** Applied quick revision points review covering string slicing & normalization.
+
