@@ -1466,3 +1466,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/typing`
 - **Focus:** Applied edge-case matrix review covering static type-hint annotations.
 
+### Dict grouping & Counter workflows (traceback reading notes)
+
+- **Date:** 2026-10-20
+- **Area:** `core/dicts`
+- **Focus:** Applied traceback reading notes review covering dict grouping & counter workflows.
+
