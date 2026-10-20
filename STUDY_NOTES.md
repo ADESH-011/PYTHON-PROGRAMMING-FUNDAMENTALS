@@ -1388,3 +1388,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/dicts`
 - **Focus:** Applied decomposition notes review covering dict grouping & counter workflows.
 
+### UTF-8 CSV/JSON round-trip checks (concise reference)
+
+- **Date:** 2026-10-20
+- **Area:** `io/csv-json`
+- **Focus:** Applied concise reference review covering utf-8 csv/json round-trip checks.
+
