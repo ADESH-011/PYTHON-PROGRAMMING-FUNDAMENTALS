@@ -1442,3 +1442,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/dicts`
 - **Focus:** Applied Pythonic idiom notes review covering dict grouping & counter workflows.
 
+### Recursion base cases & memoization (concise reference)
+
+- **Date:** 2026-10-20
+- **Area:** `core/recursion`
+- **Focus:** Applied concise reference review covering recursion base cases & memoization.
+
