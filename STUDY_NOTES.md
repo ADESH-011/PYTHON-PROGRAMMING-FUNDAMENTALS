@@ -1412,3 +1412,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/typing`
 - **Focus:** Applied decomposition notes review covering static type-hint annotations.
 
+### Lazy itertools & generator pipelines (invalid-input handling)
+
+- **Date:** 2026-10-20
+- **Area:** `stdlib/itertools`
+- **Focus:** Applied invalid-input handling review covering lazy itertools & generator pipelines.
+
