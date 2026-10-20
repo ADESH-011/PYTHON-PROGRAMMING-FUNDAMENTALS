@@ -1460,3 +1460,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/pytest`
 - **Focus:** Applied snippet walkthrough review covering parametrized pytest case design.
 
+### Static type-hint annotations (edge-case matrix)
+
+- **Date:** 2026-10-20
+- **Area:** `qa/typing`
+- **Focus:** Applied edge-case matrix review covering static type-hint annotations.
+
