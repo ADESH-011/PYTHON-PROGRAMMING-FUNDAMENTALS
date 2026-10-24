@@ -182,3 +182,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-8-file-io-edges`
 - **Note:** Listed boundary inputs to verify for `CH-8-File-IO`: empty input, duplicates, invalid types, and exception paths.
 
+## Writing informative __repr__ methods
+
+- **Date:** 2026-10-24
+- **Topic:** `dunder-repr`
+- **Note:** Return unambiguous representations from `__repr__` for debugging and human-readable summaries from `__str__`.
+
