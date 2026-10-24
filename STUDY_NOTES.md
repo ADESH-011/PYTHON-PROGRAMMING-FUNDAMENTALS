@@ -188,3 +188,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `dunder-repr`
 - **Note:** Return unambiguous representations from `__repr__` for debugging and human-readable summaries from `__str__`.
 
+## Python-Mini-Project(03) Pythonic idioms review
+
+- **Date:** 2026-10-24
+- **Topic:** `python-mini-project(03)-idioms`
+- **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `Python-Mini-Project(03)` (data serialization and round-trip checks).
+
