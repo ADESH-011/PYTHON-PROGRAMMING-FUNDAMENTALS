@@ -176,3 +176,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `kw-only`
 - **Note:** Place `*` before boolean/config parameters so callers write `run(data, strict=True)` unambiguously.
 
+## CH-8-File-IO edge-case checklist
+
+- **Date:** 2026-10-24
+- **Topic:** `ch-8-file-io-edges`
+- **Note:** Listed boundary inputs to verify for `CH-8-File-IO`: empty input, duplicates, invalid types, and exception paths.
+
