@@ -194,3 +194,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(03)-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `Python-Mini-Project(03)` (data serialization and round-trip checks).
 
+## Frequency analysis with Counter
+
+- **Date:** 2026-10-25
+- **Topic:** `counter-freq`
+- **Note:** Use `collections.Counter(items).most_common(k)` for clean histogram counting and top-k queries.
+
