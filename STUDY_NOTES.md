@@ -200,3 +200,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `counter-freq`
 - **Note:** Use `collections.Counter(items).most_common(k)` for clean histogram counting and top-k queries.
 
+## CH-9-OOPS-1 edge-case checklist
+
+- **Date:** 2026-10-26
+- **Topic:** `ch-9-oops-1-edges`
+- **Note:** Listed boundary inputs to verify for `CH-9-OOPS-1`: empty input, duplicates, invalid types, and exception paths.
+
