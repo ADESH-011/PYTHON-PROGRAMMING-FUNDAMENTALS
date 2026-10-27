@@ -212,3 +212,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(04)-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `Python-Mini-Project(04)` (splitting helpers for readability).
 
+## CH-3-Tuples-Lists walkthrough: mutability rules and unpacking idioms
+
+- **Date:** 2026-10-27
+- **Topic:** `ch-3-tuples-lists-walkthrough`
+- **Note:** Documented revision notes for `CH-3-Tuples-Lists` covering mutability rules and unpacking idioms.
+
