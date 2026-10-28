@@ -242,3 +242,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(05)-complexity`
 - **Note:** Reviewed list/dict/set operation costs and memory footprint across `Python-Mini-Project(05)`.
 
+## CH-2-Strings edge-case checklist
+
+- **Date:** 2026-10-28
+- **Topic:** `ch-2-strings-edges`
+- **Note:** Listed boundary inputs to verify for `CH-2-Strings`: empty input, duplicates, invalid types, and exception paths.
+
