@@ -218,3 +218,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-3-tuples-lists-walkthrough`
 - **Note:** Documented revision notes for `CH-3-Tuples-Lists` covering mutability rules and unpacking idioms.
 
+## Python-Mini-Project(01) time and space notes
+
+- **Date:** 2026-10-28
+- **Topic:** `python-mini-project(01)-complexity`
+- **Note:** Reviewed list/dict/set operation costs and memory footprint across `Python-Mini-Project(01)`.
+
