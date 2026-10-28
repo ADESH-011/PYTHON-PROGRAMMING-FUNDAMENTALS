@@ -230,3 +230,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-9-oops-2-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-9-OOPS-2` (inheritance, super(), and properties).
 
+## Python-Mini-Project(02) edge-case checklist
+
+- **Date:** 2026-10-28
+- **Topic:** `python-mini-project(02)-edges`
+- **Note:** Listed boundary inputs to verify for `Python-Mini-Project(02)`: empty input, duplicates, invalid types, and exception paths.
+
