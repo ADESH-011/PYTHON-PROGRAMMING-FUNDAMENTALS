@@ -224,3 +224,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(01)-complexity`
 - **Note:** Reviewed list/dict/set operation costs and memory footprint across `Python-Mini-Project(01)`.
 
+## CH-9-OOPS-2 Pythonic idioms review
+
+- **Date:** 2026-10-28
+- **Topic:** `ch-9-oops-2-idioms`
+- **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-9-OOPS-2` (inheritance, super(), and properties).
+
