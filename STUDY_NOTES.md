@@ -236,3 +236,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(02)-edges`
 - **Note:** Listed boundary inputs to verify for `Python-Mini-Project(02)`: empty input, duplicates, invalid types, and exception paths.
 
+## Python-Mini-Project(05) time and space notes
+
+- **Date:** 2026-10-28
+- **Topic:** `python-mini-project(05)-complexity`
+- **Note:** Reviewed list/dict/set operation costs and memory footprint across `Python-Mini-Project(05)`.
+
