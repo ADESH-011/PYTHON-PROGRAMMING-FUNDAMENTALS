@@ -248,3 +248,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-2-strings-edges`
 - **Note:** Listed boundary inputs to verify for `CH-2-Strings`: empty input, duplicates, invalid types, and exception paths.
 
+## CH-5-Loops Pythonic idioms review
+
+- **Date:** 2026-11-03
+- **Topic:** `ch-5-loops-idioms`
+- **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-5-Loops` (iteration patterns and early exits).
+
