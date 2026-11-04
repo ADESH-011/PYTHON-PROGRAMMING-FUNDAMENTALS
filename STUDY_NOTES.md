@@ -266,3 +266,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(06)-complexity`
 - **Note:** Reviewed list/dict/set operation costs and memory footprint across `Python-Mini-Project(06)`.
 
+## Building strings with join
+
+- **Date:** 2026-11-04
+- **Topic:** `join-perf`
+- **Note:** Accumulate chunks in a list and finish with `"".join(parts)` rather than repeated `+=` concatenation inside loops.
+
