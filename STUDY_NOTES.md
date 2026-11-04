@@ -260,3 +260,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(05)-walkthrough`
 - **Note:** Documented revision notes for `Python-Mini-Project(05)` covering deterministic error reporting.
 
+## Python-Mini-Project(06) time and space notes
+
+- **Date:** 2026-11-04
+- **Topic:** `python-mini-project(06)-complexity`
+- **Note:** Reviewed list/dict/set operation costs and memory footprint across `Python-Mini-Project(06)`.
+
