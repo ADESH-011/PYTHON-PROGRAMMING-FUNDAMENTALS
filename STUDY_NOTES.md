@@ -254,3 +254,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-5-loops-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-5-Loops` (iteration patterns and early exits).
 
+## Python-Mini-Project(05) walkthrough: deterministic error reporting
+
+- **Date:** 2026-11-04
+- **Topic:** `python-mini-project(05)-walkthrough`
+- **Note:** Documented revision notes for `Python-Mini-Project(05)` covering deterministic error reporting.
+
