@@ -1478,3 +1478,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/sets`
 - **Focus:** Applied invalid-input handling review covering set algebra & o(1) lookups.
 
+### UTF-8 CSV/JSON round-trip checks (Pythonic idiom notes)
+
+- **Date:** 2026-11-05
+- **Area:** `io/csv-json`
+- **Focus:** Applied Pythonic idiom notes review covering utf-8 csv/json round-trip checks.
+
