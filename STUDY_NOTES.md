@@ -290,3 +290,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-9-oops-1-complexity`
 - **Note:** Reviewed list/dict/set operation costs and memory footprint across `CH-9-OOPS-1`.
 
+## Python-Mini-Project(08) walkthrough: handling missing files gracefully
+
+- **Date:** 2026-11-05
+- **Topic:** `python-mini-project(08)-walkthrough`
+- **Note:** Documented revision notes for `Python-Mini-Project(08)` covering handling missing files gracefully.
+
