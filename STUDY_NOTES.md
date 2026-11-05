@@ -1472,3 +1472,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/dicts`
 - **Focus:** Applied traceback reading notes review covering dict grouping & counter workflows.
 
+### Set algebra & O(1) lookups (invalid-input handling)
+
+- **Date:** 2026-11-05
+- **Area:** `core/sets`
+- **Focus:** Applied invalid-input handling review covering set algebra & o(1) lookups.
+
