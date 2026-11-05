@@ -1508,3 +1508,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/typing`
 - **Focus:** Applied snippet walkthrough review covering static type-hint annotations.
 
+### Specific exception handling & chaining (Pythonic idiom notes)
+
+- **Date:** 2026-11-05
+- **Area:** `io/errors`
+- **Focus:** Applied Pythonic idiom notes review covering specific exception handling & chaining.
+
