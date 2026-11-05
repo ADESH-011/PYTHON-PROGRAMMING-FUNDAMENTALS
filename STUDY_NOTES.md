@@ -1502,3 +1502,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/design`
 - **Focus:** Applied snippet walkthrough review covering composition & protocol typing.
 
+### Static type-hint annotations (snippet walkthrough)
+
+- **Date:** 2026-11-05
+- **Area:** `qa/typing`
+- **Focus:** Applied snippet walkthrough review covering static type-hint annotations.
+
