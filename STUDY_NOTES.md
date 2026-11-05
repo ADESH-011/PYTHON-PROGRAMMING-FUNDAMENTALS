@@ -278,3 +278,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `backtracking`
 - **Note:** Pair append/pop mutations around recursive calls or pass immutable tuples to isolate sibling branches.
 
+## CH-9-OOPS-1 walkthrough: classes, instance state, and __repr__
+
+- **Date:** 2026-11-05
+- **Topic:** `ch-9-oops-1-walkthrough`
+- **Note:** Documented revision notes for `CH-9-OOPS-1` covering classes, instance state, and __repr__.
+
