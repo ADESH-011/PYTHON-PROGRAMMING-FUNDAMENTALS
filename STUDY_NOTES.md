@@ -1484,3 +1484,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/csv-json`
 - **Focus:** Applied Pythonic idiom notes review covering utf-8 csv/json round-trip checks.
 
+### Pathlib traversal & safe writes (lazy vs eager memory notes)
+
+- **Date:** 2026-11-05
+- **Area:** `io/pathlib`
+- **Focus:** Applied lazy vs eager memory notes review covering pathlib traversal & safe writes.
+
