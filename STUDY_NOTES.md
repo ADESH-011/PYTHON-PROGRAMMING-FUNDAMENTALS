@@ -1496,3 +1496,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/pytest`
 - **Focus:** Applied invalid-input handling review covering parametrized pytest case design.
 
+### Composition & Protocol typing (snippet walkthrough)
+
+- **Date:** 2026-11-05
+- **Area:** `oop/design`
+- **Focus:** Applied snippet walkthrough review covering composition & protocol typing.
+
