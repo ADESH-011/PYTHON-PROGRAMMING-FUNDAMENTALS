@@ -1514,3 +1514,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/errors`
 - **Focus:** Applied Pythonic idiom notes review covering specific exception handling & chaining.
 
+### Deque BFS & defaultdict grouping (common bug checklist)
+
+- **Date:** 2026-11-05
+- **Area:** `stdlib/collections`
+- **Focus:** Applied common bug checklist review covering deque bfs & defaultdict grouping.
+
