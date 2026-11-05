@@ -284,3 +284,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-9-oops-1-walkthrough`
 - **Note:** Documented revision notes for `CH-9-OOPS-1` covering classes, instance state, and __repr__.
 
+## CH-9-OOPS-1 time and space notes
+
+- **Date:** 2026-11-05
+- **Topic:** `ch-9-oops-1-complexity`
+- **Note:** Reviewed list/dict/set operation costs and memory footprint across `CH-9-OOPS-1`.
+
