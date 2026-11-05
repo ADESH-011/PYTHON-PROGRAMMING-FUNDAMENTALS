@@ -1490,3 +1490,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/pathlib`
 - **Focus:** Applied lazy vs eager memory notes review covering pathlib traversal & safe writes.
 
+### Parametrized pytest case design (invalid-input handling)
+
+- **Date:** 2026-11-05
+- **Area:** `qa/pytest`
+- **Focus:** Applied invalid-input handling review covering parametrized pytest case design.
+
