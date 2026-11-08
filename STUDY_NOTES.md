@@ -308,3 +308,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(10)-walkthrough`
 - **Note:** Documented revision notes for `Python-Mini-Project(10)` covering summary notes and complexity review.
 
+## Python-Mini-Project(06) edge-case checklist
+
+- **Date:** 2026-11-08
+- **Topic:** `python-mini-project(06)-edges`
+- **Note:** Listed boundary inputs to verify for `Python-Mini-Project(06)`: empty input, duplicates, invalid types, and exception paths.
+
