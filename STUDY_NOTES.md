@@ -296,3 +296,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(08)-walkthrough`
 - **Note:** Documented revision notes for `Python-Mini-Project(08)` covering handling missing files gracefully.
 
+## Deterministic cleanup with with-blocks
+
+- **Date:** 2026-11-08
+- **Topic:** `context-mgr`
+- **Note:** Wrap files, locks, and HTTP clients in `with` statements so descriptors close even when exceptions occur.
+
