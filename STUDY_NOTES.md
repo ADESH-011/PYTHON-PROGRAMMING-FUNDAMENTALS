@@ -314,3 +314,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(06)-edges`
 - **Note:** Listed boundary inputs to verify for `Python-Mini-Project(06)`: empty input, duplicates, invalid types, and exception paths.
 
+## CH-7-Recursion walkthrough: base cases and memoization tradeoffs
+
+- **Date:** 2026-11-08
+- **Topic:** `ch-7-recursion-walkthrough`
+- **Note:** Documented revision notes for `CH-7-Recursion` covering base cases and memoization tradeoffs.
+
