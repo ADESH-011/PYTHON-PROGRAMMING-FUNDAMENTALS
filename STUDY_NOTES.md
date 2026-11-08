@@ -302,3 +302,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `context-mgr`
 - **Note:** Wrap files, locks, and HTTP clients in `with` statements so descriptors close even when exceptions occur.
 
+## Python-Mini-Project(10) walkthrough: summary notes and complexity review
+
+- **Date:** 2026-11-08
+- **Topic:** `python-mini-project(10)-walkthrough`
+- **Note:** Documented revision notes for `Python-Mini-Project(10)` covering summary notes and complexity review.
+
