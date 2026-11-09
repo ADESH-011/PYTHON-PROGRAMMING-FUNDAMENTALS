@@ -1544,3 +1544,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/strings`
 - **Focus:** Applied common bug checklist review covering string slicing & normalization.
 
+### bisect & heapq top-k patterns (Big-O runtime check)
+
+- **Date:** 2026-11-09
+- **Area:** `dsa/bisect-heap`
+- **Focus:** Applied Big-O runtime check review covering bisect & heapq top-k patterns.
+
