@@ -1574,3 +1574,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `dsa/bisect-heap`
 - **Focus:** Applied quick revision points review covering bisect & heapq top-k patterns.
 
+### Set algebra & O(1) lookups (Big-O runtime check)
+
+- **Date:** 2026-11-09
+- **Area:** `core/sets`
+- **Focus:** Applied Big-O runtime check review covering set algebra & o(1) lookups.
+
