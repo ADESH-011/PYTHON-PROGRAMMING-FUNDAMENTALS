@@ -1532,3 +1532,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/recursion`
 - **Focus:** Applied Big-O runtime check review covering recursion base cases & memoization.
 
+### Deque BFS & defaultdict grouping (edge-case matrix)
+
+- **Date:** 2026-11-09
+- **Area:** `stdlib/collections`
+- **Focus:** Applied edge-case matrix review covering deque bfs & defaultdict grouping.
+
