@@ -1538,3 +1538,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/collections`
 - **Focus:** Applied edge-case matrix review covering deque bfs & defaultdict grouping.
 
+### String slicing & normalization (common bug checklist)
+
+- **Date:** 2026-11-09
+- **Area:** `core/strings`
+- **Focus:** Applied common bug checklist review covering string slicing & normalization.
+
