@@ -1520,3 +1520,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/collections`
 - **Focus:** Applied common bug checklist review covering deque bfs & defaultdict grouping.
 
+### Parametrized pytest case design (edge-case matrix)
+
+- **Date:** 2026-11-09
+- **Area:** `qa/pytest`
+- **Focus:** Applied edge-case matrix review covering parametrized pytest case design.
+
