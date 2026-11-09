@@ -1562,3 +1562,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/recursion`
 - **Focus:** Applied lazy vs eager memory notes review covering recursion base cases & memoization.
 
+### List comprehension & aliasing (edge-case matrix)
+
+- **Date:** 2026-11-09
+- **Area:** `core/lists`
+- **Focus:** Applied edge-case matrix review covering list comprehension & aliasing.
+
