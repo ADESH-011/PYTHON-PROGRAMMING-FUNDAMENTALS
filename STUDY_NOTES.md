@@ -326,3 +326,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-8-file-io-complexity`
 - **Note:** Reviewed list/dict/set operation costs and memory footprint across `CH-8-File-IO`.
 
+## Controlled parsing with maxsplit
+
+- **Date:** 2026-11-09
+- **Topic:** `split-maxsplit`
+- **Note:** Pass `maxsplit=1` to `str.split()` or use `str.partition()` when separating key-value headers safely.
+
