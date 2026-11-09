@@ -1526,3 +1526,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/pytest`
 - **Focus:** Applied edge-case matrix review covering parametrized pytest case design.
 
+### Recursion base cases & memoization (Big-O runtime check)
+
+- **Date:** 2026-11-09
+- **Area:** `core/recursion`
+- **Focus:** Applied Big-O runtime check review covering recursion base cases & memoization.
+
