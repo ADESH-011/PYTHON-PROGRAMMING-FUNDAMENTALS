@@ -320,3 +320,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-7-recursion-walkthrough`
 - **Note:** Documented revision notes for `CH-7-Recursion` covering base cases and memoization tradeoffs.
 
+## CH-8-File-IO time and space notes
+
+- **Date:** 2026-11-09
+- **Topic:** `ch-8-file-io-complexity`
+- **Note:** Reviewed list/dict/set operation costs and memory footprint across `CH-8-File-IO`.
+
