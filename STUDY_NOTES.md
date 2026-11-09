@@ -1568,3 +1568,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/lists`
 - **Focus:** Applied edge-case matrix review covering list comprehension & aliasing.
 
+### bisect & heapq top-k patterns (quick revision points)
+
+- **Date:** 2026-11-09
+- **Area:** `dsa/bisect-heap`
+- **Focus:** Applied quick revision points review covering bisect & heapq top-k patterns.
+
