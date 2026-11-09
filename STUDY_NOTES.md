@@ -1556,3 +1556,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/pathlib`
 - **Focus:** Applied stdlib helper review review covering pathlib traversal & safe writes.
 
+### Recursion base cases & memoization (lazy vs eager memory notes)
+
+- **Date:** 2026-11-09
+- **Area:** `core/recursion`
+- **Focus:** Applied lazy vs eager memory notes review covering recursion base cases & memoization.
+
