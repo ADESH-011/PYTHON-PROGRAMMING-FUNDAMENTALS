@@ -1592,3 +1592,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/pytest`
 - **Focus:** Applied common bug checklist review covering parametrized pytest case design.
 
+### Set algebra & O(1) lookups (snippet walkthrough)
+
+- **Date:** 2026-11-11
+- **Area:** `core/sets`
+- **Focus:** Applied snippet walkthrough review covering set algebra & o(1) lookups.
+
