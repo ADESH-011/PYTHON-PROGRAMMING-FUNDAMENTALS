@@ -1580,3 +1580,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/sets`
 - **Focus:** Applied Big-O runtime check review covering set algebra & o(1) lookups.
 
+### Static type-hint annotations (quick revision points)
+
+- **Date:** 2026-11-11
+- **Area:** `qa/typing`
+- **Focus:** Applied quick revision points review covering static type-hint annotations.
+
