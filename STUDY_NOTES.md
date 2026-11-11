@@ -1598,3 +1598,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/sets`
 - **Focus:** Applied snippet walkthrough review covering set algebra & o(1) lookups.
 
+### bisect & heapq top-k patterns (decomposition notes)
+
+- **Date:** 2026-11-11
+- **Area:** `dsa/bisect-heap`
+- **Focus:** Applied decomposition notes review covering bisect & heapq top-k patterns.
+
