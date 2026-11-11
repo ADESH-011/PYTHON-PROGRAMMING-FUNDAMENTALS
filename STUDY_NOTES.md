@@ -1586,3 +1586,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/typing`
 - **Focus:** Applied quick revision points review covering static type-hint annotations.
 
+### Parametrized pytest case design (common bug checklist)
+
+- **Date:** 2026-11-11
+- **Area:** `qa/pytest`
+- **Focus:** Applied common bug checklist review covering parametrized pytest case design.
+
