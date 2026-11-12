@@ -332,3 +332,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `split-maxsplit`
 - **Note:** Pass `maxsplit=1` to `str.split()` or use `str.partition()` when separating key-value headers safely.
 
+## CH-4-Dicts-Sets edge-case checklist
+
+- **Date:** 2026-11-12
+- **Topic:** `ch-4-dicts-sets-edges`
+- **Note:** Listed boundary inputs to verify for `CH-4-Dicts-Sets`: empty input, duplicates, invalid types, and exception paths.
+
