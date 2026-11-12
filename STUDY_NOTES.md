@@ -344,3 +344,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `type-hints`
 - **Note:** Annotate public functions with `list[str]`, `dict[str, int]`, and `X | None` for clearer IDE and reviewer checks.
 
+## CH-9-OOPS-2 walkthrough: inheritance, super(), and properties
+
+- **Date:** 2026-11-12
+- **Topic:** `ch-9-oops-2-walkthrough`
+- **Note:** Documented revision notes for `CH-9-OOPS-2` covering inheritance, super(), and properties.
+
