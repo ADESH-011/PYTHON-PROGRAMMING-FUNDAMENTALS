@@ -338,3 +338,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-4-dicts-sets-edges`
 - **Note:** Listed boundary inputs to verify for `CH-4-Dicts-Sets`: empty input, duplicates, invalid types, and exception paths.
 
+## Lightweight static typing annotations
+
+- **Date:** 2026-11-12
+- **Topic:** `type-hints`
+- **Note:** Annotate public functions with `list[str]`, `dict[str, int]`, and `X | None` for clearer IDE and reviewer checks.
+
