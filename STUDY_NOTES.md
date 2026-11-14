@@ -1616,3 +1616,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/dicts`
 - **Focus:** Applied invalid-input handling review covering dict grouping & counter workflows.
 
+### Recursion base cases & memoization (decomposition notes)
+
+- **Date:** 2026-11-14
+- **Area:** `core/recursion`
+- **Focus:** Applied decomposition notes review covering recursion base cases & memoization.
+
