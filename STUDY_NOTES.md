@@ -350,3 +350,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-9-oops-2-walkthrough`
 - **Note:** Documented revision notes for `CH-9-OOPS-2` covering inheritance, super(), and properties.
 
+## CH-8-File-IO walkthrough: UTF-8 encoding, pathlib, and context managers
+
+- **Date:** 2026-11-14
+- **Topic:** `ch-8-file-io-walkthrough`
+- **Note:** Documented revision notes for `CH-8-File-IO` covering UTF-8 encoding, pathlib, and context managers.
+
