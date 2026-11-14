@@ -1604,3 +1604,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `dsa/bisect-heap`
 - **Focus:** Applied decomposition notes review covering bisect & heapq top-k patterns.
 
+### Lazy itertools & generator pipelines (snippet walkthrough)
+
+- **Date:** 2026-11-14
+- **Area:** `stdlib/itertools`
+- **Focus:** Applied snippet walkthrough review covering lazy itertools & generator pipelines.
+
