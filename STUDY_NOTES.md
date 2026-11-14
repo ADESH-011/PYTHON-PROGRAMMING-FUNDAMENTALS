@@ -1628,3 +1628,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/pytest`
 - **Focus:** Applied quick revision points review covering parametrized pytest case design.
 
+### Parametrized pytest case design (traceback reading notes)
+
+- **Date:** 2026-11-14
+- **Area:** `qa/pytest`
+- **Focus:** Applied traceback reading notes review covering parametrized pytest case design.
+
