@@ -1634,3 +1634,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/pytest`
 - **Focus:** Applied traceback reading notes review covering parametrized pytest case design.
 
+### Pathlib traversal & safe writes (quick revision points)
+
+- **Date:** 2026-11-14
+- **Area:** `io/pathlib`
+- **Focus:** Applied quick revision points review covering pathlib traversal & safe writes.
+
