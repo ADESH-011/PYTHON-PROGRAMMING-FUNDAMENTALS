@@ -1622,3 +1622,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/recursion`
 - **Focus:** Applied decomposition notes review covering recursion base cases & memoization.
 
+### Parametrized pytest case design (quick revision points)
+
+- **Date:** 2026-11-14
+- **Area:** `qa/pytest`
+- **Focus:** Applied quick revision points review covering parametrized pytest case design.
+
