@@ -1610,3 +1610,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/itertools`
 - **Focus:** Applied snippet walkthrough review covering lazy itertools & generator pipelines.
 
+### Dict grouping & Counter workflows (invalid-input handling)
+
+- **Date:** 2026-11-14
+- **Area:** `core/dicts`
+- **Focus:** Applied invalid-input handling review covering dict grouping & counter workflows.
+
