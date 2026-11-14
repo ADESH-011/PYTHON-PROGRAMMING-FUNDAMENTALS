@@ -1640,3 +1640,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/pathlib`
 - **Focus:** Applied quick revision points review covering pathlib traversal & safe writes.
 
+### UTF-8 CSV/JSON round-trip checks (Big-O runtime check)
+
+- **Date:** 2026-11-14
+- **Area:** `io/csv-json`
+- **Focus:** Applied Big-O runtime check review covering utf-8 csv/json round-trip checks.
+
