@@ -368,3 +368,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(03)-walkthrough`
 - **Note:** Documented revision notes for `Python-Mini-Project(03)` covering data serialization and round-trip checks.
 
+## Favoring composition over deep inheritance
+
+- **Date:** 2026-11-15
+- **Topic:** `composition`
+- **Note:** Inject collaborator objects into constructors so behaviors stay testable and decoupled.
+
