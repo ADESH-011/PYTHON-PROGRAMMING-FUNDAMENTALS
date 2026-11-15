@@ -356,3 +356,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-8-file-io-walkthrough`
 - **Note:** Documented revision notes for `CH-8-File-IO` covering UTF-8 encoding, pathlib, and context managers.
 
+## CH-2-Strings walkthrough: normalization, slicing, and parsing tasks
+
+- **Date:** 2026-11-15
+- **Topic:** `ch-2-strings-walkthrough`
+- **Note:** Documented revision notes for `CH-2-Strings` covering normalization, slicing, and parsing tasks.
+
