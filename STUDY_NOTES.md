@@ -362,3 +362,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-2-strings-walkthrough`
 - **Note:** Documented revision notes for `CH-2-Strings` covering normalization, slicing, and parsing tasks.
 
+## Python-Mini-Project(03) walkthrough: data serialization and round-trip checks
+
+- **Date:** 2026-11-15
+- **Topic:** `python-mini-project(03)-walkthrough`
+- **Note:** Documented revision notes for `Python-Mini-Project(03)` covering data serialization and round-trip checks.
+
