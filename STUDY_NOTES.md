@@ -1652,3 +1652,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/collections`
 - **Focus:** Applied Pythonic idiom notes review covering deque bfs & defaultdict grouping.
 
+### Pathlib traversal & safe writes (snippet walkthrough)
+
+- **Date:** 2026-11-16
+- **Area:** `io/pathlib`
+- **Focus:** Applied snippet walkthrough review covering pathlib traversal & safe writes.
+
