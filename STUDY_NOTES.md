@@ -1646,3 +1646,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/csv-json`
 - **Focus:** Applied Big-O runtime check review covering utf-8 csv/json round-trip checks.
 
+### Deque BFS & defaultdict grouping (Pythonic idiom notes)
+
+- **Date:** 2026-11-16
+- **Area:** `stdlib/collections`
+- **Focus:** Applied Pythonic idiom notes review covering deque bfs & defaultdict grouping.
+
