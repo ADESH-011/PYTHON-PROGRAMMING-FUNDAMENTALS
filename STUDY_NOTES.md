@@ -386,3 +386,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-8-file-io-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-8-File-IO` (UTF-8 encoding, pathlib, and context managers).
 
+## Eliminating boilerplate with dataclass
+
+- **Date:** 2026-11-16
+- **Topic:** `dataclasses`
+- **Note:** Use `@dataclass(frozen=True, slots=True)` for immutable value objects with automatic `__eq__` and `__repr__`.
+
