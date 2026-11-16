@@ -380,3 +380,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `pytest-params`
 - **Note:** Test empty inputs, singletons, Unicode strings, and negative numbers cleanly with `@pytest.mark.parametrize`.
 
+## CH-8-File-IO Pythonic idioms review
+
+- **Date:** 2026-11-16
+- **Topic:** `ch-8-file-io-idioms`
+- **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-8-File-IO` (UTF-8 encoding, pathlib, and context managers).
+
