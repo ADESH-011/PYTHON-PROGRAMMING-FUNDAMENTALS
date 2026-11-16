@@ -374,3 +374,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `composition`
 - **Note:** Inject collaborator objects into constructors so behaviors stay testable and decoupled.
 
+## Parametrized edge-case tests
+
+- **Date:** 2026-11-16
+- **Topic:** `pytest-params`
+- **Note:** Test empty inputs, singletons, Unicode strings, and negative numbers cleanly with `@pytest.mark.parametrize`.
+
