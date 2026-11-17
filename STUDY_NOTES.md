@@ -1700,3 +1700,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/recursion`
 - **Focus:** Applied Pythonic idiom notes review covering recursion base cases & memoization.
 
+### bisect & heapq top-k patterns (snippet walkthrough)
+
+- **Date:** 2026-11-17
+- **Area:** `dsa/bisect-heap`
+- **Focus:** Applied snippet walkthrough review covering bisect & heapq top-k patterns.
+
