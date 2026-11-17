@@ -392,3 +392,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `dataclasses`
 - **Note:** Use `@dataclass(frozen=True, slots=True)` for immutable value objects with automatic `__eq__` and `__repr__`.
 
+## Catching specific exceptions only
+
+- **Date:** 2026-11-17
+- **Topic:** `exception-scope`
+- **Note:** Avoid bare `except:`; catch concrete classes (`ValueError`, `KeyError`, `OSError`) and chain context with `raise ... from err`.
+
