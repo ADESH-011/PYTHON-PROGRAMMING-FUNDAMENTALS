@@ -1688,3 +1688,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/recursion`
 - **Focus:** Applied invalid-input handling review covering recursion base cases & memoization.
 
+### Closures, *args & keyword-only APIs (decomposition notes)
+
+- **Date:** 2026-11-17
+- **Area:** `core/functions`
+- **Focus:** Applied decomposition notes review covering closures, *args & keyword-only apis.
+
