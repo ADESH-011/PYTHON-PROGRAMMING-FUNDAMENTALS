@@ -1736,3 +1736,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/csv-json`
 - **Focus:** Applied decomposition notes review covering utf-8 csv/json round-trip checks.
 
+### bisect & heapq top-k patterns (stdlib helper review)
+
+- **Date:** 2026-11-17
+- **Area:** `dsa/bisect-heap`
+- **Focus:** Applied stdlib helper review review covering bisect & heapq top-k patterns.
+
