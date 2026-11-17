@@ -398,3 +398,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `exception-scope`
 - **Note:** Avoid bare `except:`; catch concrete classes (`ValueError`, `KeyError`, `OSError`) and chain context with `raise ... from err`.
 
+## CH-4-Dicts-Sets time and space notes
+
+- **Date:** 2026-11-17
+- **Topic:** `ch-4-dicts-sets-complexity`
+- **Note:** Reviewed list/dict/set operation costs and memory footprint across `CH-4-Dicts-Sets`.
+
