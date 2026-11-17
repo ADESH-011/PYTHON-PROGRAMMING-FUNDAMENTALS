@@ -1664,3 +1664,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/errors`
 - **Focus:** Applied quick revision points review covering specific exception handling & chaining.
 
+### Specific exception handling & chaining (decomposition notes)
+
+- **Date:** 2026-11-17
+- **Area:** `io/errors`
+- **Focus:** Applied decomposition notes review covering specific exception handling & chaining.
+
