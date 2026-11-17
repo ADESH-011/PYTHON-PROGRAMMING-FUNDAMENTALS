@@ -1724,3 +1724,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/lists`
 - **Focus:** Applied Big-O runtime check review covering list comprehension & aliasing.
 
+### Set algebra & O(1) lookups (stdlib helper review)
+
+- **Date:** 2026-11-17
+- **Area:** `core/sets`
+- **Focus:** Applied stdlib helper review review covering set algebra & o(1) lookups.
+
