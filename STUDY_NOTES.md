@@ -1682,3 +1682,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/itertools`
 - **Focus:** Applied quick revision points review covering lazy itertools & generator pipelines.
 
+### Recursion base cases & memoization (invalid-input handling)
+
+- **Date:** 2026-11-17
+- **Area:** `core/recursion`
+- **Focus:** Applied invalid-input handling review covering recursion base cases & memoization.
+
