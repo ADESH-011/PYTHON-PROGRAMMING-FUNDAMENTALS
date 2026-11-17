@@ -1670,3 +1670,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/errors`
 - **Focus:** Applied decomposition notes review covering specific exception handling & chaining.
 
+### UTF-8 CSV/JSON round-trip checks (common bug checklist)
+
+- **Date:** 2026-11-17
+- **Area:** `io/csv-json`
+- **Focus:** Applied common bug checklist review covering utf-8 csv/json round-trip checks.
+
