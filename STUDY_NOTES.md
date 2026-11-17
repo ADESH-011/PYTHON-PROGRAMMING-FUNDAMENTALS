@@ -1694,3 +1694,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/functions`
 - **Focus:** Applied decomposition notes review covering closures, *args & keyword-only apis.
 
+### Recursion base cases & memoization (Pythonic idiom notes)
+
+- **Date:** 2026-11-17
+- **Area:** `core/recursion`
+- **Focus:** Applied Pythonic idiom notes review covering recursion base cases & memoization.
+
