@@ -1712,3 +1712,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/functions`
 - **Focus:** Applied common bug checklist review covering closures, *args & keyword-only apis.
 
+### String slicing & normalization (Pythonic idiom notes)
+
+- **Date:** 2026-11-17
+- **Area:** `core/strings`
+- **Focus:** Applied Pythonic idiom notes review covering string slicing & normalization.
+
