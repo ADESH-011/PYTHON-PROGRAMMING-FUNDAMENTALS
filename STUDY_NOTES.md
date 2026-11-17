@@ -1676,3 +1676,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/csv-json`
 - **Focus:** Applied common bug checklist review covering utf-8 csv/json round-trip checks.
 
+### Lazy itertools & generator pipelines (quick revision points)
+
+- **Date:** 2026-11-17
+- **Area:** `stdlib/itertools`
+- **Focus:** Applied quick revision points review covering lazy itertools & generator pipelines.
+
