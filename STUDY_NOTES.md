@@ -1706,3 +1706,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `dsa/bisect-heap`
 - **Focus:** Applied snippet walkthrough review covering bisect & heapq top-k patterns.
 
+### Closures, *args & keyword-only APIs (common bug checklist)
+
+- **Date:** 2026-11-17
+- **Area:** `core/functions`
+- **Focus:** Applied common bug checklist review covering closures, *args & keyword-only apis.
+
