@@ -1730,3 +1730,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/sets`
 - **Focus:** Applied stdlib helper review review covering set algebra & o(1) lookups.
 
+### UTF-8 CSV/JSON round-trip checks (decomposition notes)
+
+- **Date:** 2026-11-17
+- **Area:** `io/csv-json`
+- **Focus:** Applied decomposition notes review covering utf-8 csv/json round-trip checks.
+
