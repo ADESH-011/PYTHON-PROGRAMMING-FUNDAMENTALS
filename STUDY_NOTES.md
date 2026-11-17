@@ -1718,3 +1718,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/strings`
 - **Focus:** Applied Pythonic idiom notes review covering string slicing & normalization.
 
+### List comprehension & aliasing (Big-O runtime check)
+
+- **Date:** 2026-11-17
+- **Area:** `core/lists`
+- **Focus:** Applied Big-O runtime check review covering list comprehension & aliasing.
+
