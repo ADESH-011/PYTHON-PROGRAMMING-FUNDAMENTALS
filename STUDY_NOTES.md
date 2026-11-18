@@ -422,3 +422,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(04)-edges`
 - **Note:** Listed boundary inputs to verify for `Python-Mini-Project(04)`: empty input, duplicates, invalid types, and exception paths.
 
+## Slicing without IndexError
+
+- **Date:** 2026-11-18
+- **Topic:** `slice-bounds`
+- **Note:** Python slices clamp cleanly at sequence ends; `[::-1]` reverses and `s[::2]` steps cleanly without manual bounds.
+
