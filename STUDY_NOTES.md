@@ -410,3 +410,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-4-dicts-sets-walkthrough`
 - **Note:** Documented revision notes for `CH-4-Dicts-Sets` covering hashing semantics and frequency maps.
 
+## Python-Mini-Project(07) edge-case checklist
+
+- **Date:** 2026-11-18
+- **Topic:** `python-mini-project(07)-edges`
+- **Note:** Listed boundary inputs to verify for `Python-Mini-Project(07)`: empty input, duplicates, invalid types, and exception paths.
+
