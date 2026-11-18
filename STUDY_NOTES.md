@@ -404,3 +404,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-4-dicts-sets-complexity`
 - **Note:** Reviewed list/dict/set operation costs and memory footprint across `CH-4-Dicts-Sets`.
 
+## CH-4-Dicts-Sets walkthrough: hashing semantics and frequency maps
+
+- **Date:** 2026-11-18
+- **Topic:** `ch-4-dicts-sets-walkthrough`
+- **Note:** Documented revision notes for `CH-4-Dicts-Sets` covering hashing semantics and frequency maps.
+
