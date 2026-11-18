@@ -428,3 +428,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `slice-bounds`
 - **Note:** Python slices clamp cleanly at sequence ends; `[::-1]` reverses and `s[::2]` steps cleanly without manual bounds.
 
+## CH-9-OOPS-2 time and space notes
+
+- **Date:** 2026-11-18
+- **Topic:** `ch-9-oops-2-complexity`
+- **Note:** Reviewed list/dict/set operation costs and memory footprint across `CH-9-OOPS-2`.
+
