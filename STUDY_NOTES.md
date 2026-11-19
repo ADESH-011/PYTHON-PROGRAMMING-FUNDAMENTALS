@@ -434,3 +434,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-9-oops-2-complexity`
 - **Note:** Reviewed list/dict/set operation costs and memory footprint across `CH-9-OOPS-2`.
 
+## Python call-stack limits
+
+- **Date:** 2026-11-19
+- **Topic:** `recursion-limit`
+- **Note:** CPython defaults near 1000 frames; convert deep graph/tree DFS loops to explicit list stacks when inputs scale.
+
