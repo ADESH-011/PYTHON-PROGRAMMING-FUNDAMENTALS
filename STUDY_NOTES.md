@@ -440,3 +440,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `recursion-limit`
 - **Note:** CPython defaults near 1000 frames; convert deep graph/tree DFS loops to explicit list stacks when inputs scale.
 
+## Assignment expressions in loops
+
+- **Date:** 2026-11-20
+- **Topic:** `walrus`
+- **Note:** Use `while chunk := f.read(8192):` for clean streaming reads without repeating priming statements.
+
