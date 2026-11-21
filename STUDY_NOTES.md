@@ -446,3 +446,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `walrus`
 - **Note:** Use `while chunk := f.read(8192):` for clean streaming reads without repeating priming statements.
 
+## Formatted string literals and specs
+
+- **Date:** 2026-11-21
+- **Topic:** `fstrings`
+- **Note:** Use f-strings with debug syntax `f"{x=}"` and precision specifiers like `f"{val:,.2f}"` for crisp logging.
+
