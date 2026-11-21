@@ -452,3 +452,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `fstrings`
 - **Note:** Use f-strings with debug syntax `f"{x=}"` and precision specifiers like `f"{val:,.2f}"` for crisp logging.
 
+## CH-9-OOPS-1 Pythonic idioms review
+
+- **Date:** 2026-11-21
+- **Topic:** `ch-9-oops-1-idioms`
+- **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-9-OOPS-1` (classes, instance state, and __repr__).
+
