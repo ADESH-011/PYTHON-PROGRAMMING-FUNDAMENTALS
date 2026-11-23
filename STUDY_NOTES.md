@@ -1748,3 +1748,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/design`
 - **Focus:** Applied invalid-input handling review covering composition & protocol typing.
 
+### Dataclasses, __repr__ & slots (invalid-input handling)
+
+- **Date:** 2026-11-23
+- **Area:** `oop/classes`
+- **Focus:** Applied invalid-input handling review covering dataclasses, __repr__ & slots.
+
