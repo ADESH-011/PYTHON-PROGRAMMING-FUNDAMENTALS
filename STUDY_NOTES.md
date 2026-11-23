@@ -1766,3 +1766,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/design`
 - **Focus:** Applied common bug checklist review covering composition & protocol typing.
 
+### Parametrized pytest case design (stdlib helper review)
+
+- **Date:** 2026-11-23
+- **Area:** `qa/pytest`
+- **Focus:** Applied stdlib helper review review covering parametrized pytest case design.
+
