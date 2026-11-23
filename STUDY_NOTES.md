@@ -1760,3 +1760,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/classes`
 - **Focus:** Applied decomposition notes review covering dataclasses, __repr__ & slots.
 
+### Composition & Protocol typing (common bug checklist)
+
+- **Date:** 2026-11-23
+- **Area:** `oop/design`
+- **Focus:** Applied common bug checklist review covering composition & protocol typing.
+
