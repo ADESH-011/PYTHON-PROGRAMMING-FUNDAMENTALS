@@ -1754,3 +1754,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/classes`
 - **Focus:** Applied invalid-input handling review covering dataclasses, __repr__ & slots.
 
+### Dataclasses, __repr__ & slots (decomposition notes)
+
+- **Date:** 2026-11-23
+- **Area:** `oop/classes`
+- **Focus:** Applied decomposition notes review covering dataclasses, __repr__ & slots.
+
