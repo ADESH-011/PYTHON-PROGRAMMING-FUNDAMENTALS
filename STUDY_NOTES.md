@@ -1778,3 +1778,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/dicts`
 - **Focus:** Applied quick revision points review covering dict grouping & counter workflows.
 
+### Deque BFS & defaultdict grouping (Big-O runtime check)
+
+- **Date:** 2026-11-23
+- **Area:** `stdlib/collections`
+- **Focus:** Applied Big-O runtime check review covering deque bfs & defaultdict grouping.
+
