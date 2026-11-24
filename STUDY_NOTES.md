@@ -458,3 +458,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-9-oops-1-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-9-OOPS-1` (classes, instance state, and __repr__).
 
+## CH-2-Strings time and space notes
+
+- **Date:** 2026-11-24
+- **Topic:** `ch-2-strings-complexity`
+- **Note:** Reviewed list/dict/set operation costs and memory footprint across `CH-2-Strings`.
+
