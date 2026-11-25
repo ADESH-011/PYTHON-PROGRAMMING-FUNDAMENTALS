@@ -488,3 +488,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `truthiness`
 - **Note:** Empty containers (`[]`, `{}`, `set()`, `""`), `0`, and `None` evaluate falsy; check `is None` explicitly when `0` is valid.
 
+## CH-7-Recursion time and space notes
+
+- **Date:** 2026-11-25
+- **Topic:** `ch-7-recursion-complexity`
+- **Note:** Reviewed list/dict/set operation costs and memory footprint across `CH-7-Recursion`.
+
