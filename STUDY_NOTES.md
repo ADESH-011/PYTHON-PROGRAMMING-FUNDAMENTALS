@@ -470,3 +470,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(08)-edges`
 - **Note:** Listed boundary inputs to verify for `Python-Mini-Project(08)`: empty input, duplicates, invalid types, and exception paths.
 
+## CH-5-Loops walkthrough: iteration patterns and early exits
+
+- **Date:** 2026-11-25
+- **Topic:** `ch-5-loops-walkthrough`
+- **Note:** Documented revision notes for `CH-5-Loops` covering iteration patterns and early exits.
+
