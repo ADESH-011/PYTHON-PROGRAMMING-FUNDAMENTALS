@@ -476,3 +476,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-5-loops-walkthrough`
 - **Note:** Documented revision notes for `CH-5-Loops` covering iteration patterns and early exits.
 
+## Python-Mini-Project(02) time and space notes
+
+- **Date:** 2026-11-25
+- **Topic:** `python-mini-project(02)-complexity`
+- **Note:** Reviewed list/dict/set operation costs and memory footprint across `Python-Mini-Project(02)`.
+
