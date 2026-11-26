@@ -1790,3 +1790,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/errors`
 - **Focus:** Applied traceback reading notes review covering specific exception handling & chaining.
 
+### Deque BFS & defaultdict grouping (concise reference)
+
+- **Date:** 2026-11-26
+- **Area:** `stdlib/collections`
+- **Focus:** Applied concise reference review covering deque bfs & defaultdict grouping.
+
