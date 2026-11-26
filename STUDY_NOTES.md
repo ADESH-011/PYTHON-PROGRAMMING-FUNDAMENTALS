@@ -1784,3 +1784,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/collections`
 - **Focus:** Applied Big-O runtime check review covering deque bfs & defaultdict grouping.
 
+### Specific exception handling & chaining (traceback reading notes)
+
+- **Date:** 2026-11-26
+- **Area:** `io/errors`
+- **Focus:** Applied traceback reading notes review covering specific exception handling & chaining.
+
