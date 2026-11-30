@@ -1832,3 +1832,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/pathlib`
 - **Focus:** Applied decomposition notes review covering pathlib traversal & safe writes.
 
+### Pathlib traversal & safe writes (Big-O runtime check)
+
+- **Date:** 2026-11-30
+- **Area:** `io/pathlib`
+- **Focus:** Applied Big-O runtime check review covering pathlib traversal & safe writes.
+
