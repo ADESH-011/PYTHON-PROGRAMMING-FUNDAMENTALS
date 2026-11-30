@@ -1826,3 +1826,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/sets`
 - **Focus:** Applied quick revision points review covering set algebra & o(1) lookups.
 
+### Pathlib traversal & safe writes (decomposition notes)
+
+- **Date:** 2026-11-30
+- **Area:** `io/pathlib`
+- **Focus:** Applied decomposition notes review covering pathlib traversal & safe writes.
+
