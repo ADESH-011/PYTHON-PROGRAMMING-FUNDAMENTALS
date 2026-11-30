@@ -1808,3 +1808,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/strings`
 - **Focus:** Applied stdlib helper review review covering string slicing & normalization.
 
+### Dataclasses, __repr__ & slots (concise reference)
+
+- **Date:** 2026-11-30
+- **Area:** `oop/classes`
+- **Focus:** Applied concise reference review covering dataclasses, __repr__ & slots.
+
