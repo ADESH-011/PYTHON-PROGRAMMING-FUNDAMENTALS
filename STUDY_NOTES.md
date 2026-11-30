@@ -494,3 +494,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-7-recursion-complexity`
 - **Note:** Reviewed list/dict/set operation costs and memory footprint across `CH-7-Recursion`.
 
+## Computed attributes with @property
+
+- **Date:** 2026-11-30
+- **Topic:** `properties`
+- **Note:** Expose validated read/write state via `@property` without forcing callers to switch to getter/setter method calls.
+
