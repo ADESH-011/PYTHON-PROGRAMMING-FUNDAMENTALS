@@ -500,3 +500,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `properties`
 - **Note:** Expose validated read/write state via `@property` without forcing callers to switch to getter/setter method calls.
 
+## Python-Mini-Project(03) edge-case checklist
+
+- **Date:** 2026-11-30
+- **Topic:** `python-mini-project(03)-edges`
+- **Note:** Listed boundary inputs to verify for `Python-Mini-Project(03)`: empty input, duplicates, invalid types, and exception paths.
+
