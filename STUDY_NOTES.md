@@ -1820,3 +1820,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/design`
 - **Focus:** Applied concise reference review covering composition & protocol typing.
 
+### Set algebra & O(1) lookups (quick revision points)
+
+- **Date:** 2026-11-30
+- **Area:** `core/sets`
+- **Focus:** Applied quick revision points review covering set algebra & o(1) lookups.
+
