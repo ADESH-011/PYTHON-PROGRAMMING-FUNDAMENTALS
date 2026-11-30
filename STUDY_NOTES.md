@@ -1802,3 +1802,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `qa/pytest`
 - **Focus:** Applied decomposition notes review covering parametrized pytest case design.
 
+### String slicing & normalization (stdlib helper review)
+
+- **Date:** 2026-11-30
+- **Area:** `core/strings`
+- **Focus:** Applied stdlib helper review review covering string slicing & normalization.
+
