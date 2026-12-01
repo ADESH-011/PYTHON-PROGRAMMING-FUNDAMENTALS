@@ -524,3 +524,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-3-tuples-lists-complexity`
 - **Note:** Reviewed list/dict/set operation costs and memory footprint across `CH-3-Tuples-Lists`.
 
+## Readable list comprehensions
+
+- **Date:** 2026-12-01
+- **Topic:** `list-comp`
+- **Note:** Keep comprehensions to one clear transform and optional filter; drop to explicit `for` loops when logic branches deeply.
+
