@@ -512,3 +512,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(02)-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `Python-Mini-Project(02)` (edge-case handling on invalid entries).
 
+## Safe lookups with get and setdefault
+
+- **Date:** 2026-12-01
+- **Topic:** `dict-get`
+- **Note:** Prefer `d.get(k, default)` for reads and `collections.defaultdict` for grouping instead of manual key checks.
+
