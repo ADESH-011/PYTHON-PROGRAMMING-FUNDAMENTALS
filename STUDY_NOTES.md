@@ -518,3 +518,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `dict-get`
 - **Note:** Prefer `d.get(k, default)` for reads and `collections.defaultdict` for grouping instead of manual key checks.
 
+## CH-3-Tuples-Lists time and space notes
+
+- **Date:** 2026-12-01
+- **Topic:** `ch-3-tuples-lists-complexity`
+- **Note:** Reviewed list/dict/set operation costs and memory footprint across `CH-3-Tuples-Lists`.
+
