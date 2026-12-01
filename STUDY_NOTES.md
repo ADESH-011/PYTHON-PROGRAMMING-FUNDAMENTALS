@@ -530,3 +530,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `list-comp`
 - **Note:** Keep comprehensions to one clear transform and optional filter; drop to explicit `for` loops when logic branches deeply.
 
+## Shallow list copies and aliasing
+
+- **Date:** 2026-12-01
+- **Topic:** `aliasing`
+- **Note:** Avoid `[[0]*n]*m` for 2D grids because rows alias the same list; write `[[0]*n for _ in range(m)]`.
+
