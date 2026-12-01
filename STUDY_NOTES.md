@@ -1844,3 +1844,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `io/csv-json`
 - **Focus:** Applied snippet walkthrough review covering utf-8 csv/json round-trip checks.
 
+### Deque BFS & defaultdict grouping (invalid-input handling)
+
+- **Date:** 2026-12-01
+- **Area:** `stdlib/collections`
+- **Focus:** Applied invalid-input handling review covering deque bfs & defaultdict grouping.
+
