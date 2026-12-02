@@ -536,3 +536,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `aliasing`
 - **Note:** Avoid `[[0]*n]*m` for 2D grids because rows alias the same list; write `[[0]*n for _ in range(m)]`.
 
+## CH-6-Functions Pythonic idioms review
+
+- **Date:** 2026-12-02
+- **Topic:** `ch-6-functions-idioms`
+- **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-6-Functions` (pure helpers, defaults, and scope).
+
