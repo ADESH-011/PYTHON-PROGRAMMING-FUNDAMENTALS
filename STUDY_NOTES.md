@@ -542,3 +542,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-6-functions-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-6-Functions` (pure helpers, defaults, and scope).
 
+## CH-6-Functions walkthrough: pure helpers, defaults, and scope
+
+- **Date:** 2026-12-02
+- **Topic:** `ch-6-functions-walkthrough`
+- **Note:** Documented revision notes for `CH-6-Functions` covering pure helpers, defaults, and scope.
+
