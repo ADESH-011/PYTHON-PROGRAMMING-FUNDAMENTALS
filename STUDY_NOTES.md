@@ -548,3 +548,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-6-functions-walkthrough`
 - **Note:** Documented revision notes for `CH-6-Functions` covering pure helpers, defaults, and scope.
 
+## Python-Mini-Project(08) time and space notes
+
+- **Date:** 2026-12-03
+- **Topic:** `python-mini-project(08)-complexity`
+- **Note:** Reviewed list/dict/set operation costs and memory footprint across `Python-Mini-Project(08)`.
+
