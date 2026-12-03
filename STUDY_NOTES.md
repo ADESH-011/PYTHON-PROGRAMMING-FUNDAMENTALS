@@ -554,3 +554,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(08)-complexity`
 - **Note:** Reviewed list/dict/set operation costs and memory footprint across `Python-Mini-Project(08)`.
 
+## strip vs removeprefix/removesuffix
+
+- **Date:** 2026-12-03
+- **Topic:** `strip-chars`
+- **Note:** Use `removeprefix`/`removesuffix` (Python 3.9+) instead of `lstrip`/`rstrip`, which strip character sets rather than substrings.
+
