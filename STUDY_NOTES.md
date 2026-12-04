@@ -1856,3 +1856,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/classes`
 - **Focus:** Applied quick revision points review covering dataclasses, __repr__ & slots.
 
+### Closures, *args & keyword-only APIs (invalid-input handling)
+
+- **Date:** 2026-12-04
+- **Area:** `core/functions`
+- **Focus:** Applied invalid-input handling review covering closures, *args & keyword-only apis.
+
