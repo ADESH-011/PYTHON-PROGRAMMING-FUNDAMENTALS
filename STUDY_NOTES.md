@@ -1850,3 +1850,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/collections`
 - **Focus:** Applied invalid-input handling review covering deque bfs & defaultdict grouping.
 
+### Dataclasses, __repr__ & slots (quick revision points)
+
+- **Date:** 2026-12-04
+- **Area:** `oop/classes`
+- **Focus:** Applied quick revision points review covering dataclasses, __repr__ & slots.
+
