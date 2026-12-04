@@ -566,3 +566,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(04)-complexity`
 - **Note:** Reviewed list/dict/set operation costs and memory footprint across `Python-Mini-Project(04)`.
 
+## Understanding for-else search loops
+
+- **Date:** 2026-12-04
+- **Topic:** `for-else`
+- **Note:** The `else` block runs only if the loop completes without `break`—handy for clean search-and-fallback logic.
+
