@@ -1862,3 +1862,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/functions`
 - **Focus:** Applied invalid-input handling review covering closures, *args & keyword-only apis.
 
+### Deque BFS & defaultdict grouping (snippet walkthrough)
+
+- **Date:** 2026-12-04
+- **Area:** `stdlib/collections`
+- **Focus:** Applied snippet walkthrough review covering deque bfs & defaultdict grouping.
+
