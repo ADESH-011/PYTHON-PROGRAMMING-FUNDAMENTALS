@@ -578,3 +578,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(09)-complexity`
 - **Note:** Reviewed list/dict/set operation costs and memory footprint across `Python-Mini-Project(09)`.
 
+## Python-Mini-Project(01) walkthrough: CLI input validation and clean prompts
+
+- **Date:** 2026-12-05
+- **Topic:** `python-mini-project(01)-walkthrough`
+- **Note:** Documented revision notes for `Python-Mini-Project(01)` covering CLI input validation and clean prompts.
+
