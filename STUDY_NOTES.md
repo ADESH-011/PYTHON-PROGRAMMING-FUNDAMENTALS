@@ -572,3 +572,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `for-else`
 - **Note:** The `else` block runs only if the loop completes without `break`—handy for clean search-and-fallback logic.
 
+## Python-Mini-Project(09) time and space notes
+
+- **Date:** 2026-12-05
+- **Topic:** `python-mini-project(09)-complexity`
+- **Note:** Reviewed list/dict/set operation costs and memory footprint across `Python-Mini-Project(09)`.
+
