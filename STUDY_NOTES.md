@@ -590,3 +590,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `enumerate-zip`
 - **Note:** Use `enumerate(items, start=1)` and `zip(a, b, strict=True)` instead of manual index counters.
 
+## Python-Mini-Project(09) walkthrough: improving output formatting clarity
+
+- **Date:** 2026-12-06
+- **Topic:** `python-mini-project(09)-walkthrough`
+- **Note:** Documented revision notes for `Python-Mini-Project(09)` covering improving output formatting clarity.
+
