@@ -584,3 +584,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(01)-walkthrough`
 - **Note:** Documented revision notes for `Python-Mini-Project(01)` covering CLI input validation and clean prompts.
 
+## Iterating with enumerate and zip
+
+- **Date:** 2026-12-06
+- **Topic:** `enumerate-zip`
+- **Note:** Use `enumerate(items, start=1)` and `zip(a, b, strict=True)` instead of manual index counters.
+
