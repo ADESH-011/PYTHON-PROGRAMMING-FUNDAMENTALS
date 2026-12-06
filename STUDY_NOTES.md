@@ -596,3 +596,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(09)-walkthrough`
 - **Note:** Documented revision notes for `Python-Mini-Project(09)` covering improving output formatting clarity.
 
+## Memoizing pure functions with cache
+
+- **Date:** 2026-12-06
+- **Topic:** `lru-cache`
+- **Note:** Use `@functools.lru_cache(maxsize=None)` for overlapping recursive subproblems over hashable arguments.
+
