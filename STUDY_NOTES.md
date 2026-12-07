@@ -602,3 +602,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `lru-cache`
 - **Note:** Use `@functools.lru_cache(maxsize=None)` for overlapping recursive subproblems over hashable arguments.
 
+## Python-Mini-Project(05) Pythonic idioms review
+
+- **Date:** 2026-12-07
+- **Topic:** `python-mini-project(05)-idioms`
+- **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `Python-Mini-Project(05)` (deterministic error reporting).
+
