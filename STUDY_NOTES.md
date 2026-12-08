@@ -608,3 +608,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(05)-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `Python-Mini-Project(05)` (deterministic error reporting).
 
+## CH-7-Recursion Pythonic idioms review
+
+- **Date:** 2026-12-08
+- **Topic:** `ch-7-recursion-idioms`
+- **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-7-Recursion` (base cases and memoization tradeoffs).
+
