@@ -614,3 +614,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-7-recursion-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-7-Recursion` (base cases and memoization tradeoffs).
 
+## Python-Mini-Project(10) edge-case checklist
+
+- **Date:** 2026-12-08
+- **Topic:** `python-mini-project(10)-edges`
+- **Note:** Listed boundary inputs to verify for `Python-Mini-Project(10)`: empty input, duplicates, invalid types, and exception paths.
+
