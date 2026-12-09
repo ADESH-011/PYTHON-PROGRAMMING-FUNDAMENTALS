@@ -620,3 +620,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(10)-edges`
 - **Note:** Listed boundary inputs to verify for `Python-Mini-Project(10)`: empty input, duplicates, invalid types, and exception paths.
 
+## Python-Mini-Project(06) Pythonic idioms review
+
+- **Date:** 2026-12-09
+- **Topic:** `python-mini-project(06)-idioms`
+- **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `Python-Mini-Project(06)` (testing boundary inputs cleanly).
+
