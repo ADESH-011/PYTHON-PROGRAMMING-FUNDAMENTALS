@@ -632,3 +632,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `try-else`
 - **Note:** Move post-success logic into the `else:` block so unrelated bugs aren't swallowed by the `except:` handler.
 
+## CH-5-Loops edge-case checklist
+
+- **Date:** 2026-12-12
+- **Topic:** `ch-5-loops-edges`
+- **Note:** Listed boundary inputs to verify for `CH-5-Loops`: empty input, duplicates, invalid types, and exception paths.
+
