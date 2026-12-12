@@ -644,3 +644,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(10)-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `Python-Mini-Project(10)` (summary notes and complexity review).
 
+## Modern filesystem paths with pathlib
+
+- **Date:** 2026-12-12
+- **Topic:** `pathlib`
+- **Note:** Prefer `Path(__file__).resolve().parent / 'data'` over string concatenation and `os.path.join`.
+
