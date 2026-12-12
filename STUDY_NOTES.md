@@ -626,3 +626,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(06)-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `Python-Mini-Project(06)` (testing boundary inputs cleanly).
 
+## Keeping try blocks narrow
+
+- **Date:** 2026-12-12
+- **Topic:** `try-else`
+- **Note:** Move post-success logic into the `else:` block so unrelated bugs aren't swallowed by the `except:` handler.
+
