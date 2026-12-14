@@ -1868,3 +1868,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `stdlib/collections`
 - **Focus:** Applied snippet walkthrough review covering deque bfs & defaultdict grouping.
 
+### Parametrized pytest case design (Big-O runtime check)
+
+- **Date:** 2026-12-14
+- **Area:** `qa/pytest`
+- **Focus:** Applied Big-O runtime check review covering parametrized pytest case design.
+
