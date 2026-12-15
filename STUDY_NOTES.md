@@ -1904,3 +1904,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `dsa/bisect-heap`
 - **Focus:** Applied common bug checklist review covering bisect & heapq top-k patterns.
 
+### String slicing & normalization (traceback reading notes)
+
+- **Date:** 2026-12-15
+- **Area:** `core/strings`
+- **Focus:** Applied traceback reading notes review covering string slicing & normalization.
+
