@@ -1892,3 +1892,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/recursion`
 - **Focus:** Applied stdlib helper review review covering recursion base cases & memoization.
 
+### Dataclasses, __repr__ & slots (stdlib helper review)
+
+- **Date:** 2026-12-15
+- **Area:** `oop/classes`
+- **Focus:** Applied stdlib helper review review covering dataclasses, __repr__ & slots.
+
