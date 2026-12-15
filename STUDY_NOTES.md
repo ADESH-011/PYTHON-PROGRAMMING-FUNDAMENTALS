@@ -1880,3 +1880,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/strings`
 - **Focus:** Applied concise reference review covering string slicing & normalization.
 
+### Dict grouping & Counter workflows (concise reference)
+
+- **Date:** 2026-12-15
+- **Area:** `core/dicts`
+- **Focus:** Applied concise reference review covering dict grouping & counter workflows.
+
