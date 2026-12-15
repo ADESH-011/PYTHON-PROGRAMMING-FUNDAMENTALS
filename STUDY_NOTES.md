@@ -1898,3 +1898,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `oop/classes`
 - **Focus:** Applied stdlib helper review review covering dataclasses, __repr__ & slots.
 
+### bisect & heapq top-k patterns (common bug checklist)
+
+- **Date:** 2026-12-15
+- **Area:** `dsa/bisect-heap`
+- **Focus:** Applied common bug checklist review covering bisect & heapq top-k patterns.
+
