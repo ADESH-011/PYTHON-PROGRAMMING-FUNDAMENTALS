@@ -650,3 +650,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `pathlib`
 - **Note:** Prefer `Path(__file__).resolve().parent / 'data'` over string concatenation and `os.path.join`.
 
+## CH-2-Strings Pythonic idioms review
+
+- **Date:** 2026-12-16
+- **Topic:** `ch-2-strings-idioms`
+- **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-2-Strings` (normalization, slicing, and parsing tasks).
+
