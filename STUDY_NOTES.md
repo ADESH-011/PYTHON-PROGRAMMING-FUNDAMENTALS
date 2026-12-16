@@ -656,3 +656,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-2-strings-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `CH-2-Strings` (normalization, slicing, and parsing tasks).
 
+## Python-Mini-Project(07) Pythonic idioms review
+
+- **Date:** 2026-12-16
+- **Topic:** `python-mini-project(07)-idioms`
+- **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `Python-Mini-Project(07)` (avoiding duplicated lookup logic).
+
