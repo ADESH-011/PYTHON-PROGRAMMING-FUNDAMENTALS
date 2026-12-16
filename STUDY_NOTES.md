@@ -662,3 +662,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(07)-idioms`
 - **Note:** Captured cleaner stdlib alternatives and readability refinements applicable to `Python-Mini-Project(07)` (avoiding duplicated lookup logic).
 
+## Structural typing with Protocol
+
+- **Date:** 2026-12-16
+- **Topic:** `abc-protocol`
+- **Note:** Define `typing.Protocol` interfaces when duck-typed collaborators shouldn't share a base class.
+
