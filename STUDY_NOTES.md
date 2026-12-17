@@ -668,3 +668,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `abc-protocol`
 - **Note:** Define `typing.Protocol` interfaces when duck-typed collaborators shouldn't share a base class.
 
+## Priority queues with heapq
+
+- **Date:** 2026-12-17
+- **Topic:** `heapq-topk`
+- **Note:** Use `heapq.heappush`/`heappop` or `heapq.nlargest` for streaming top-k selection in O(n log k).
+
