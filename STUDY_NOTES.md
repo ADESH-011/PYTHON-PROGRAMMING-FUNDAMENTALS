@@ -674,3 +674,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `heapq-topk`
 - **Note:** Use `heapq.heappush`/`heappop` or `heapq.nlargest` for streaming top-k selection in O(n log k).
 
+## Safe CSV handling in Python
+
+- **Date:** 2026-12-17
+- **Topic:** `csv-newline`
+- **Note:** Always open CSV files with `encoding='utf-8', newline=''` so `csv.reader`/`csv.DictWriter` handle line endings cleanly.
+
