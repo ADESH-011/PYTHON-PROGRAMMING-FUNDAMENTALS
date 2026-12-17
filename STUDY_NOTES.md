@@ -680,3 +680,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `csv-newline`
 - **Note:** Always open CSV files with `encoding='utf-8', newline=''` so `csv.reader`/`csv.DictWriter` handle line endings cleanly.
 
+## Python-Mini-Project(05) edge-case checklist
+
+- **Date:** 2026-12-17
+- **Topic:** `python-mini-project(05)-edges`
+- **Note:** Listed boundary inputs to verify for `Python-Mini-Project(05)`: empty input, duplicates, invalid types, and exception paths.
+
