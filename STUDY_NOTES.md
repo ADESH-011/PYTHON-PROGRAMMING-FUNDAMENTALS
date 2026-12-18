@@ -686,3 +686,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(05)-edges`
 - **Note:** Listed boundary inputs to verify for `Python-Mini-Project(05)`: empty input, duplicates, invalid types, and exception paths.
 
+## Avoiding mutable default arguments
+
+- **Date:** 2026-12-18
+- **Topic:** `mutable-default`
+- **Note:** Default parameters bind once at definition time; accept `items=None` and initialize `[]` inside the function.
+
