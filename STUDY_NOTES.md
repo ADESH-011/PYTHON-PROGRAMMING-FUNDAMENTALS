@@ -692,3 +692,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `mutable-default`
 - **Note:** Default parameters bind once at definition time; accept `items=None` and initialize `[]` inside the function.
 
+## Python-Mini-Project(09) edge-case checklist
+
+- **Date:** 2026-12-19
+- **Topic:** `python-mini-project(09)-edges`
+- **Note:** Listed boundary inputs to verify for `Python-Mini-Project(09)`: empty input, duplicates, invalid types, and exception paths.
+
