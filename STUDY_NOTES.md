@@ -1910,3 +1910,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Area:** `core/strings`
 - **Focus:** Applied traceback reading notes review covering string slicing & normalization.
 
+### Pathlib traversal & safe writes (invalid-input handling)
+
+- **Date:** 2026-12-22
+- **Area:** `io/pathlib`
+- **Focus:** Applied invalid-input handling review covering pathlib traversal & safe writes.
+
