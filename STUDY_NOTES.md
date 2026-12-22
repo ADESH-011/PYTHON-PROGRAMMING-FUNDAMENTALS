@@ -704,3 +704,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(10)-complexity`
 - **Note:** Reviewed list/dict/set operation costs and memory footprint across `Python-Mini-Project(10)`.
 
+## CH-1-Intro walkthrough: expressions, print formatting, and REPL checks
+
+- **Date:** 2026-12-22
+- **Topic:** `ch-1-intro-walkthrough`
+- **Note:** Documented revision notes for `CH-1-Intro` covering expressions, print formatting, and REPL checks.
+
