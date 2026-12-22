@@ -710,3 +710,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-1-intro-walkthrough`
 - **Note:** Documented revision notes for `CH-1-Intro` covering expressions, print formatting, and REPL checks.
 
+## O(1) queue pops with collections.deque
+
+- **Date:** 2026-12-22
+- **Topic:** `deque-bfs`
+- **Note:** Use `deque.popleft()` in BFS traversals because `list.pop(0)` shifts every remaining element in O(n).
+
