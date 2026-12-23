@@ -728,3 +728,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `argparse-cli`
 - **Note:** Parse flags with `argparse.ArgumentParser`, validate file paths early, and return non-zero exit codes on errors.
 
+## Merging dicts with union operator
+
+- **Date:** 2026-12-23
+- **Topic:** `dict-merge`
+- **Note:** Combine configuration mappings non-destructively via `merged = defaults | overrides` (Python 3.9+).
+
