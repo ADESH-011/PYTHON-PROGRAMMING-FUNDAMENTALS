@@ -734,3 +734,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `dict-merge`
 - **Note:** Combine configuration mappings non-destructively via `merged = defaults | overrides` (Python 3.9+).
 
+## CH-5-Loops time and space notes
+
+- **Date:** 2026-12-23
+- **Topic:** `ch-5-loops-complexity`
+- **Note:** Reviewed list/dict/set operation costs and memory footprint across `CH-5-Loops`.
+
