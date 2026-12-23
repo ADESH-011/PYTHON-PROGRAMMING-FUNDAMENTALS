@@ -722,3 +722,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `itertools`
 - **Note:** Use `islice`, `chain`, `groupby`, and `pairwise` for fast lazy iteration without extra allocations.
 
+## Structured CLIs with argparse
+
+- **Date:** 2026-12-23
+- **Topic:** `argparse-cli`
+- **Note:** Parse flags with `argparse.ArgumentParser`, validate file paths early, and return non-zero exit codes on errors.
+
