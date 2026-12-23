@@ -716,3 +716,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `deque-bfs`
 - **Note:** Use `deque.popleft()` in BFS traversals because `list.pop(0)` shifts every remaining element in O(n).
 
+## Pipelines with itertools helpers
+
+- **Date:** 2026-12-23
+- **Topic:** `itertools`
+- **Note:** Use `islice`, `chain`, `groupby`, and `pairwise` for fast lazy iteration without extra allocations.
+
