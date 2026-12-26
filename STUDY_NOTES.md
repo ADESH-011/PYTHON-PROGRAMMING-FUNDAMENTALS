@@ -758,3 +758,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-1-intro-edges`
 - **Note:** Listed boundary inputs to verify for `CH-1-Intro`: empty input, duplicates, invalid types, and exception paths.
 
+## Python-Mini-Project(06) walkthrough: testing boundary inputs cleanly
+
+- **Date:** 2026-12-26
+- **Topic:** `python-mini-project(06)-walkthrough`
+- **Note:** Documented revision notes for `Python-Mini-Project(06)` covering testing boundary inputs cleanly.
+
