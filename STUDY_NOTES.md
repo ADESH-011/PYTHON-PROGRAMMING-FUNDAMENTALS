@@ -752,3 +752,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(07)-walkthrough`
 - **Note:** Documented revision notes for `Python-Mini-Project(07)` covering avoiding duplicated lookup logic.
 
+## CH-1-Intro edge-case checklist
+
+- **Date:** 2026-12-26
+- **Topic:** `ch-1-intro-edges`
+- **Note:** Listed boundary inputs to verify for `CH-1-Intro`: empty input, duplicates, invalid types, and exception paths.
+
