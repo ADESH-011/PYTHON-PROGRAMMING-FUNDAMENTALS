@@ -746,3 +746,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `ch-1-intro-complexity`
 - **Note:** Reviewed list/dict/set operation costs and memory footprint across `CH-1-Intro`.
 
+## Python-Mini-Project(07) walkthrough: avoiding duplicated lookup logic
+
+- **Date:** 2026-12-26
+- **Topic:** `python-mini-project(07)-walkthrough`
+- **Note:** Documented revision notes for `Python-Mini-Project(07)` covering avoiding duplicated lookup logic.
+
