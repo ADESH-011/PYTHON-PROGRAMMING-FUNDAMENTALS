@@ -764,3 +764,9 @@ Incremental practice notes covering `CH-1-Intro` through `CH-9-OOPS-2` and mini-
 - **Topic:** `python-mini-project(06)-walkthrough`
 - **Note:** Documented revision notes for `Python-Mini-Project(06)` covering testing boundary inputs cleanly.
 
+## CH-7-Recursion edge-case checklist
+
+- **Date:** 2026-12-29
+- **Topic:** `ch-7-recursion-edges`
+- **Note:** Listed boundary inputs to verify for `CH-7-Recursion`: empty input, duplicates, invalid types, and exception paths.
+
